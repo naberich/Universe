@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+          "title": "Google Play Integrity locks out alternative operating systems",
           "src": "Hacker News Front",
-          "url": "https://drawsolve.com/blog/building-with-ai"
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
         },
         {
           "idx": 2,
-          "title": "T. Rowe Price raises $880M for late-stage startups",
-          "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/"
+          "title": "NSA, NIST, and post-quantum cryptography",
+          "src": "Hacker News Front",
+          "url": "https://blog.cr.yp.to/20220805-nsa.html"
         },
         {
           "idx": 3,
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+          "title": "Pipedream Cybersecurity Incident",
+          "src": "Hacker News Front",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE"
         },
         {
           "idx": 4,
-          "title": "The post-quantum right answers for December 2026",
+          "title": "FreeHand",
           "src": "Hacker News Front",
-          "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
+          "url": "https://microsoft.github.io/FreeHand/"
         },
         {
           "idx": 5,
-          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-          "src": "少数派",
-          "url": "https://sspai.com/post/119998"
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "src": "Hacker News Front",
+          "url": "https://bspicesim.com/"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-          "summary": "Article URL: https://drawsolve.com/blog/building-with-ai Comments URL: https://news.ycombinator.com/item?id=50754860 Points: 23 # Comments: 8",
+          "title": "Google Play Integrity locks out alternative operating systems",
+          "summary": "Article URL: https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems Comments URL: https://news.ycombinator.com/item?id=50770970 Points: 29 # Comments: 4",
           "source": "Hacker News Front",
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "T. Rowe Price raises $880M for late-stage startups",
-          "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-          "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+          "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "The post-quantum right answers for December 2026",
-          "summary": "Article URL: https://www.latacora.com/blog/post-quantum-right-answers-december-2026/ Comments URL: https://news.ycombinator.com/item?id=50754649 Points: 6 # Comments: 2",
+          "title": "NSA, NIST, and post-quantum cryptography",
+          "summary": "Article URL: https://blog.cr.yp.to/20220805-nsa.html Comments URL: https://news.ycombinator.com/item?id=50770896 Points: 19 # Comments: 3",
           "source": "Hacker News Front",
-          "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "派早报：微信适配液态玻璃和 iPhone Duo 等",
-          "summary": "Apple 公布 2026 年度应用榜单，OpenAI 的近期动态等。查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/119998",
-          "time": "1h ago",
-          "tags": [],
-          "market": "中国"
-        },
-        {
-          "title": "Personal Finance in Claude",
-          "summary": "Article URL: https://claude.com/resources/articles/introducing-personal-finance-in-claude Comments URL: https://news.ycombinator.com/item?id=50754549 Points: 43 # Comments: 62",
-          "source": "Hacker News Front",
-          "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-          "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-          "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion e",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Inference startup Baseten raises $3B at $30B valuation",
-          "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Silicon Valley, is this your king?",
-          "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without ",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+          "url": "https://blog.cr.yp.to/20220805-nsa.html",
           "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Pipedream Cybersecurity Incident",
+          "summary": "Article URL: https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE Comments URL: https://news.ycombinator.com/item?id=50770684 Points: 17 # Comments: 2",
+          "source": "Hacker News Front",
+          "url": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "FreeHand",
+          "summary": "Article URL: https://microsoft.github.io/FreeHand/ Comments URL: https://news.ycombinator.com/item?id=50770612 Points: 12 # Comments: 5",
+          "source": "Hacker News Front",
+          "url": "https://microsoft.github.io/FreeHand/",
+          "time": "3h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+          "summary": "Article URL: https://bspicesim.com/ Comments URL: https://news.ycombinator.com/item?id=50770393 Points: 78 # Comments: 25",
+          "source": "Hacker News Front",
+          "url": "https://bspicesim.com/",
+          "time": "3h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "What broke when I enabled PQC for Git and SSH",
+          "summary": "Article URL: https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f Comments URL: https://news.ycombinator.com/item?id=50770294 Points: 81 # Comments: 31",
+          "source": "Hacker News Front",
+          "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+          "time": "4h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+          "summary": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 184 # Comments: 106",
+          "source": "Hacker News Front",
+          "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+          "time": "6h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Tinybrowser: A browser running directly in the browser",
+          "summary": "Article URL: https://tinybrowser.ericc.ch/ Comments URL: https://news.ycombinator.com/item?id=50769304 Points: 104 # Comments: 44",
+          "source": "Hacker News Front",
+          "url": "https://tinybrowser.ericc.ch/",
+          "time": "6h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "time": "7h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+          "summary": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 87 # Comments: 61",
+          "source": "Hacker News Front",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "time": "7h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-          "src": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/allenai/molmo3"
+          "title": "Expanding AI access for California’s public servants",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
         },
         {
           "idx": 2,
-          "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-          "src": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/intuit"
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "src": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         },
         {
           "idx": 3,
-          "title": "How we measure alignment",
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
           "src": "OpenAI Blog",
-          "url": "https://openai.com/index/how-we-measure-alignment"
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         },
         {
           "idx": 4,
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "src": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/pillsbury"
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "src": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/qwen4"
         },
         {
           "idx": 5,
-          "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "src": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/qvac/visionpsy2-blog"
+          "url": "https://huggingface.co/blog/allenai/molmo3"
         }
       ],
       "aiBrief": {
@@ -274,11 +274,47 @@
       },
       "news": [
         {
+          "title": "Expanding AI access for California’s public servants",
+          "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/expanding-ai-access-california-government",
+          "time": "16h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ash: a leading Physical AI model built for the edge",
+          "summary": "",
+          "source": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+          "time": "17h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Sierra completes 3 months of work in 2 days with Codex",
+          "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+          "time": "1d ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "summary": "",
+          "source": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/qwen4",
+          "time": "1d ago",
+          "tags": [],
+          "market": null
+        },
+        {
           "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/allenai/molmo3",
-          "time": "9h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -287,7 +323,7 @@
           "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/intuit",
-          "time": "11h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -296,7 +332,7 @@
           "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/how-we-measure-alignment",
-          "time": "13h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -305,7 +341,7 @@
           "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/pillsbury",
-          "time": "17h ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -314,7 +350,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "time": "20h ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -323,42 +359,6 @@
           "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-          "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/leave-a-nest",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-          "summary": "",
-          "source": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Joint statement on transition to post-quantum cryptography",
-          "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-          "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership",
           "time": "2d ago",
           "tags": [],
           "market": null
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "White House says Trump has issued 63 pardons and commutations",
+          "title": "Massive fire engulfs St. Louis warehouse in US",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Can Ghana turn its raw commodities into industrial wealth?",
+          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Clashes in Beirut as Hezbollah protests enter third day",
+          "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
           "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 5,
-          "title": "New York City to ban fast e-bikes after fatal crashes",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+          "title": "The peril of affordability politics",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "White House says Trump has issued 63 pardons and commutations",
-          "summary": "The Republican leader has issued the highest number of pardons since President Bill Clinton during his second term.",
+          "title": "Massive fire engulfs St. Louis warehouse in US",
+          "summary": "Massive fire engulfs St. Louis warehouse in US",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Can Ghana turn its raw commodities into industrial wealth?",
-          "summary": "Ghana wants to process more of its cocoa, rubber and cashew at home, but who stands to benefit?",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/4/can-ghana-turn-its-raw-commodities-into-industrial-wealth?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Clashes in Beirut as Hezbollah protests enter third day",
-          "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-          "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
+          "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+          "summary": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+          "summary": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "New York City to ban fast e-bikes after fatal crashes",
-          "summary": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
+          "title": "The peril of affordability politics",
+          "summary": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Why Europe is struggling to contain the rise of the far right",
+          "summary": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Highway tunnel fire in China kills 26, state media reports",
+          "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss",
-          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
-          "summary": "Discoveries signalled that the technology would come under threat from AI sooner than anticipated",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Iran war live: Tehran claims more tankers hitting naval mines in Hormuz",
-          "summary": "Iran’s IRGC says an oil tanker is ablaze in the Strait of Hormuz after hitting a sea mine during a covert exit.",
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "summary": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz?traffic_source=rss",
-          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Trump signs permitting bill for development despite environment concerns",
-          "summary": "The law seeks to reduce delays in developing key infrastructure, despite warnings from environmental groups.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss",
-          "time": "1h ago",
+          "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+          "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
-          "summary": "US Secretary of State Rubio says US is seeking European help to supply Ukraine amid shortage of interceptors.",
+          "title": "Trump mocks California county, renames forest after John Wayne",
+          "summary": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-          "summary": "Antonio Guterres urges accountability for attacks on aid workers in Sudan, as UN workers in country face fatal attacks.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss",
-          "time": "1h ago",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat",
+          "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire"
         },
         {
           "idx": 2,
-          "title": "Beijing HyperStrong CEO on CATL Parnership",
+          "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/beijing-hyperstrong-ceo-on-catl-parnership-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days"
         },
         {
           "idx": 3,
-          "title": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+          "title": "How long can investors continue to buy the dip?",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1"
         },
         {
           "idx": 4,
-          "title": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit"
+          "title": "Airtel Money shows London still has emerging-market pull",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path"
+          "title": "Does the AI panic mean it’s time to stash cash under the mattress?",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat",
-          "summary": "Philippine inflation eased in November thanks to lower prices for fuel and key agricultural commodities like rice and vegetables, and a series of interest rate hikes by the central bank.",
+          "title": "Oil Firm With Indian Roots Is Quietly Building a Nigerian Empire",
+          "summary": "A Nigerian oil company, founded by two brothers once at the center of one of India’s biggest corporate scandals, is rapidly expanding its reach across Africa’s top crude producer.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Beijing HyperStrong CEO on CATL Parnership",
-          "summary": "Chinese energy-storage firm, Beijing HyperStrong, is ramping up its global ambitions, saying it expects overseas markets to account for half its revenue by around 2029. CEO, Jianhui Zhang, told Bloomberg’s Annabelle Drou",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/beijing-hyperstrong-ceo-on-catl-parnership-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
-          "summary": "South Korean stocks advanced, pushing the benchmark index’s gain from a November low to more than 20% and putting it on course to enter a technical bull market.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "R.R. Donnelley to Pay $17 Million in SEC Case Over Brazil Unit",
-          "summary": "R.R. Donnelley & Sons agreed to pay the US Securities and Exchange Commission more than $17.5 million to settle a probe into a Brazilian unit’s handling of standardized testing printing contracts.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/r-r-donnelley-to-pay-17-million-in-sec-case-over-brazil-unit",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-          "summary": "A softer-than-forecast employment report looms as a potential fresh trigger for rate volatility that would force traders to reassess their Federal Reserve expectations for 2027.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Cantor-Backed BGC Alerts Singapore Police Over Unusual Trades",
-          "summary": "Cantor Fitzgerald LP-backed BGC Group Inc. contacted police and the financial regulator in Singapore over trades handled by one of its fuel brokers that included a firm which has been part-owned by her father since last ",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/cantor-backed-bgc-alerts-singapore-police-over-unusual-trades",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Crypto’s Crisis of Faith Deepens as AI Threatens to Crack Code",
-          "summary": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that promised to democratize finance has again been tarnishe",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/crypto-s-crisis-of-faith-deepens-as-ai-threatens-to-crack-code",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Gold Holds Gains as AI-Driven Crypto Rout Revives Haven Demand",
-          "summary": "Gold held gains as traders sought haven assets following a rout in Bitcoin and other cryptocurrencies, putting it on track for a second weekly advance.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/gold-holds-gain-as-ai-driven-crypto-rout-revives-haven-demand",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Latest Oil Market News and Analysis for Dec. 4",
-          "summary": "Oil steadied after dropping on Thursday, as escalating clashes between the US and Iran competed with expectations for ample global supplies.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/oil-firm-with-indian-roots-is-quietly-building-a-nigerian-empire",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Asian Stocks Rise as Korea Rallies, Bitcoin Sinks: Markets Wrap",
-          "summary": "Asian stocks rose as gains in US chipmakers bolstered sentiment and helped sustain the recovery in the artificial intelligence trade following November’s turmoil. Bitcoin traded near a two-year low after plunging on Thur",
+          "title": "Cash-Strapped SpiceJet to Suspend Flights for Six Days",
+          "summary": "SpiceJet Ltd. is suspending scheduled flights for six days starting Saturday as the cash-strapped Indian carrier seeks to stabilize its operations and shore up finances.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/stock-market-today-dow-s-p-live-updates",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/cash-strapped-spicejet-to-suspend-flights-for-six-days",
           "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "How long can investors continue to buy the dip?",
+          "summary": "There are still a lot of worries overhanging stocks",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Airtel Money shows London still has emerging-market pull",
+          "summary": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Does the AI panic mean it’s time to stash cash under the mattress?",
+          "summary": "Government advice to open a second bank account sees the prepper mentality move to our personal finances",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "It’s time to abolish stamp duty — a 300-year-old drag on growth",
+          "summary": "A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Global pension plans shift away from US assets",
+          "summary": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Warren Buffett and the triumph of the casino",
+          "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+          "summary": "Miami’s breakneck growth since the pandemic that’s attracted hedge funds, asset managers and other financial professionals is set to continue in the coming years, according to a top Bank of America executive.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+          "time": "5h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
+          "summary": "At least 26 people were killed after a truck caught fire inside a highway tunnel in southeastern China, trapping vehicles behind it, according to state broadcaster China Central Television.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+          "time": "6h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 01:36 UTC",
+      "updated": "Updated 08:37 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-          "src": "Stratechery",
-          "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/"
+          "title": "I made a AI tutor, now its teaching in my uni for $0.0103 USD",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771372"
         },
         {
           "idx": 2,
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "src": "Nielsen Norman",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+          "title": "Experimenting with AI agents to make new browser engine from scratch",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771349"
         },
         {
           "idx": 3,
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "src": "Nielsen Norman",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+          "title": "A hybrid ML-DSA session cookie is 4,682 bytes. Chrome allows 4,09",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771113"
         },
         {
           "idx": 4,
-          "title": "AWS re:Invent, Structural Security, Ergo",
-          "src": "Stratechery",
-          "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/"
+          "title": "Attention span is cooked – I can't even read articles or papers in one sitting",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770947"
         },
         {
           "idx": 5,
-          "title": "Be brief. Be brilliant. Be gone.",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone"
+          "title": "OpenHands Cloud Security Incident (Dec 3, 2026)",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770897"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-          "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-          "time": "14h ago",
+          "title": "I made a AI tutor, now its teaching in my uni for $0.0103 USD",
+          "summary": "It teaches you by drawing on a whiteboard, explains you're any doubt in under 56 sec by drawing on the board. It's cheap to operate that is to answer you're each query that too by drawing on board it takes around $0.0103",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771372",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-time; Europe)",
-          "summary": "We're looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, EU-based. Applications due December 18, 2026.",
-          "source": "Nielsen Norman",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-full/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "time": "1d ago",
+          "title": "Experimenting with AI agents to make new browser engine from scratch",
+          "summary": "This is an experiment where multiple ai agents build a completely new browser engine from scratch from a single prompt. Every decision is made by them. Of course, I won't expect much from this experiment as I think they ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771349",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Job Opening: Senior Experience Designer (Remote, Full-Time, US Based)",
-          "summary": "We are looking for a senior experience designer to lead UX design for nngroup.com, mentor our designers and teach an NN/G Live Online course. Fully remote, US-based. Applications due December 18, 2026.",
-          "source": "Nielsen Norman",
-          "url": "https://www.nngroup.com/news/item/job-opening-senior-experience-designer-remote-us-b/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "time": "1d ago",
+          "title": "A hybrid ML-DSA session cookie is 4,682 bytes. Chrome allows 4,09",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50771113 Points: 2 # Comments: 0",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50771113",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "AWS re:Invent, Structural Security, Ergo",
-          "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-          "time": "1d ago",
+          "title": "Attention span is cooked – I can't even read articles or papers in one sitting",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50770947 Points: 3 # Comments: 3",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770947",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Be brief. Be brilliant. Be gone.",
-          "summary": "How to communicate effectively to executives in high-stakes situations",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone",
-          "time": "2d ago",
+          "title": "OpenHands Cloud Security Incident (Dec 3, 2026)",
+          "summary": "A new day, a new incident! OpenHands notified users via email about a security breach involving multiple zero-day vulnerabilities. Hello, On December 3 we detected unauthorized access to parts of OpenHands Cloud infrastr",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770897",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
-          "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-          "time": "2d ago",
+          "title": "OpenAI Lied about ad revenue lol",
+          "summary": "OpenAI CFO Sarah Friar says that $3B annual ad revenue figure was calculated by multiplying one day by 365. Comments URL: https://news.ycombinator.com/item?id=50770878 Points: 4 # Comments: 3",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770878",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🎙️ How I AI: My late-2026 model bench + 5 AI video workflows I actually use",
-          "summary": "Your weekly listens from How I AI, part of the Lenny's Podcast Network",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench",
-          "time": "3d ago",
+          "title": "Deterministic ~0.04ms pre-execution payout firewall for AI agents (MIT)",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50770821 Points: 1 # Comments: 1",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770821",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "My AI video stack: 5 workflows with Gemini 4 Neon and Claude Opus 5.5",
-          "summary": "Listen now | 🎙️ Turning recordings into shorts, changelogs into pop-punk product videos, and blog posts into animated podcasts with Claude, Gemini 4 Neon, Suno, and HyperFrames",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with",
-          "time": "3d ago",
+          "title": "Ask HN: Is there is any offline password manager that use PQC?",
+          "summary": "The only one I was able to find is Paw, anything else available? Refrance: https://github.com/lucor/paw Comments URL: https://news.ycombinator.com/item?id=50770776 Points: 2 # Comments: 1",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770776",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Agentic Commerce and Cart Construction",
-          "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
-          "time": "3d ago",
+          "title": "Ask HN: How to post one Hacker News without getting flagged or banned?",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50770098 Points: 1 # Comments: 2",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770098",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Coding is solved—now what do we do? | Simon Willison",
-          "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
-          "time": "4d ago",
+          "title": "Nameless.is an AI",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50770092 Points: 2 # Comments: 0",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50770092",
+          "time": "4h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-04T01:36:35.412Z"
+  "generatedAt": "2026-12-05T08:37:55.758Z"
 }
