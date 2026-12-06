@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 19:40 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "src": "Hacker News Front",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html"
+          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+          "src": "少数派",
+          "url": "https://sspai.com/post/119330"
         },
         {
           "idx": 2,
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+          "title": "Minisign 2 Is Here",
+          "src": "Hacker News Front",
+          "url": "https://00f.net/2026/12/04/minisign2/"
         },
         {
           "idx": 3,
-          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
+          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
           "src": "Hacker News Front",
-          "url": "https://ibexlang.org/polars.html"
+          "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812"
         },
         {
           "idx": 4,
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
           "src": "Hacker News Front",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
         },
         {
           "idx": 5,
-          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
+          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
           "src": "Hacker News Front",
-          "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
+          "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
-          "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 5 # Comments: 0",
-          "source": "Hacker News Front",
-          "url": "https://dreamstation.systems/personal/dkimdebian.html",
-          "time": "just now",
+          "title": "OhMyShot：开源 CleanShot X 替代，一站式搞定常见需求",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "source": "少数派",
+          "url": "https://sspai.com/post/119330",
+          "time": "1h ago",
           "tags": [],
-          "market": "欧美"
+          "market": "中国"
         },
         {
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-          "summary": "IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame: from ibex_polars import IbexEn",
+          "title": "Minisign 2 Is Here",
+          "summary": "Article URL: https://00f.net/2026/12/04/minisign2/ Comments URL: https://news.ycombinator.com/item?id=50781605 Points: 22 # Comments: 0",
           "source": "Hacker News Front",
-          "url": "https://ibexlang.org/polars.html",
+          "url": "https://00f.net/2026/12/04/minisign2/",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-          "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 351 # Comments: 324",
+          "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+          "summary": "Article URL: https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812 Comments URL: https://news.ycombinator.com/item?id=50781441 Points: 4 # Comments: 0",
           "source": "Hacker News Front",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-          "summary": "Article URL: https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote Comments URL: https://news.ycombinator.com/item?id=50775540 Points: 77 # Comments: 13",
+          "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+          "summary": "Article URL: https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94 Comments URL: https://news.ycombinator.com/item?id=50781297 Points: 80 # Comments: 15",
           "source": "Hacker News Front",
-          "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
+          "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "XGIMI Elfin Flip 4K projector review: Impressive picture quality in a compact package",
-          "summary": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+          "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+          "summary": "Article URL: https://polyproto.org/blog/2026/12/04/pqc-situation/ Comments URL: https://news.ycombinator.com/item?id=50781274 Points: 10 # Comments: 3",
+          "source": "Hacker News Front",
+          "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Jensen Huang does not recall",
-          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-          "time": "2h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-          "summary": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+          "title": "Pioneer Head Unit Animations",
+          "summary": "Article URL: https://github.com/youxufkhan/carozerra Comments URL: https://news.ycombinator.com/item?id=50781172 Points: 18 # Comments: 4",
+          "source": "Hacker News Front",
+          "url": "https://github.com/youxufkhan/carozerra",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
-          "summary": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love a",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
-          "time": "3h ago",
+          "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 179 # Comments: 44",
+          "source": "Hacker News Front",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "time": "4h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
-          "summary": "Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge As a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit s",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
-          "time": "3h ago",
+          "title": "Time to Replace the Managers with AI?",
+          "summary": "Article URL: https://openexecutive.ai Comments URL: https://news.ycombinator.com/item?id=50780803 Points: 26 # Comments: 27",
+          "source": "Hacker News Front",
+          "url": "https://openexecutive.ai",
+          "time": "4h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Practical Quantum Safe Bitcoin",
+          "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 36 # Comments: 27",
+          "source": "Hacker News Front",
+          "url": "https://github.com/EspressoSystems/PQSB",
+          "time": "5h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+          "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 58 # Comments: 6",
+          "source": "Hacker News Front",
+          "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+          "time": "5h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,7 +194,7 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 19:40 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
@@ -278,7 +278,7 @@
           "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "time": "10h ago",
+          "time": "23h ago",
           "tags": [],
           "market": null
         },
@@ -305,7 +305,7 @@
           "summary": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -314,7 +314,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/qwen4",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -350,7 +350,7 @@
           "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/pillsbury",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -359,7 +359,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         }
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 19:40 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "US military executes Fort Hood attacker by firing squad",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
           "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 2,
-          "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"
+          "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
         },
         {
           "idx": 3,
-          "title": "Nine killed in Baloch separatist attack on Pakistan mine",
+          "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "Massive fire engulfs two warehouses in St Louis",
+          "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss"
+          "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss"
         },
         {
           "idx": 5,
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          "title": "Netanyahu’s embrace of the far right may bring his demise",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "summary": "The execution, the first carried out by the US military since 1961, has been the subject of a years-long legal battle.",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "US executes Fort Hood gunman Nidal Hasan by firing squad",
-          "summary": "Hasan’s execution was the US military’s first by firing squad since 1945.",
+          "title": "At least 8 hostages killed in attack on Pakistan’s Reko Diq mine",
+          "summary": "Australian and two South Africans among the fatalities at the Reko Diq project part-owned by Canada’s Barrick",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+          "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Nine killed in Baloch separatist attack on Pakistan mine",
-          "summary": "Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Massive fire engulfs two warehouses in St Louis",
-          "summary": "A massive fire broke out at an abandoned five-storey brick warehouse in St Louis's Near North Riverfront neighbourhood.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-two-warehouses-in-st-louis?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-          "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Hezbollah says it is launching political movement to defend its existence",
-          "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-          "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+          "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+          "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+          "url": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Netanyahu’s embrace of the far right may bring his demise",
+          "summary": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Children in war zones cannot wait for another anniversary",
+          "summary": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+          "summary": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-          "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+          "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+          "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-          "summary": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
+          "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+          "summary": "At least one dead and three others missing, the national emergency services say.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
           "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Could Buffett have thrived in a post-American world?",
+          "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 19:41 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 19:41 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
+          "title": "Australia House Auctions Struggle as Property Downturn Deepens",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens"
         },
         {
           "idx": 2,
-          "title": "By The Way: Headlines You May Have Missed",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video"
+          "title": "Could Buffett have thrived in a post-American world?",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1"
         },
         {
           "idx": 3,
-          "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market"
+          "title": "Wall Street prepares to pull an all-nighter on stock trading",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1"
         },
         {
           "idx": 4,
-          "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video"
+          "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video"
+          "title": "Can France’s biggest private equity firm preserve its independence?",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Pointed! Bloomberg’s Weekly News Quiz For Risk-Takers",
-          "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players’ knowledge of the news but also their confidence in their answers. Join Bloomberg’s Lisa Mateo, Christina Ruffini and Tim Stenovec as the",
+          "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+          "summary": "Australia’s housing market continued to struggle, with fewer than half of homes put up for auction finding buyers for a fourth straight week, underscoring the deepening property downturn.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
           "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "By The Way: Headlines You May Have Missed",
-          "summary": "Ad space on your family home walls, co-owning a home with friends, and location tracking in relationships: Join Lisa Mateo, Christina Ruffini and Tim Stenovec for a roundup of headlines you may have missed, but gotta see",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
+          "title": "Could Buffett have thrived in a post-American world?",
+          "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
           "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-          "summary": "Sudden movement in some of the oldest Bitcoin in existence is stirring fears over the cryptocurrency’s long-term security, rattling a market already walloped by newfound artificial intelligence threats.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+          "title": "Wall Street prepares to pull an all-nighter on stock trading",
+          "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
           "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
-          "summary": "Bloomberg News Supreme Court reporter Greg Stohr joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to discuss the court’s refusal to halt the scheduled execution of the Fort Hood shooter and its co",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
+          "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+          "summary": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
           "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Turnberry’s Soffer Says Art Basel Miami Has Helped Transform City",
-          "summary": "Jackie Soffer, chief executive officer of Turnberry Associates, spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about how she infuses art and culture into her real estate development projects and at the Avent",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
+          "title": "Can France’s biggest private equity firm preserve its independence?",
+          "summary": "Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Singapore on the hunt for energy security deals",
+          "summary": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
           "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Former Ambassadors Weigh Trump’s Global Strategy",
-          "summary": "On Bloomberg This Weekend, former US Ambassador to the European Union Gordon Sondland and former US Ambassador to NATO Julianne Smith discuss President Donald Trump’s foreign policy, including negotiations over Ukraine, ",
+          "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+          "summary": "For decades, Asian investors seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US ",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
-          "time": "4h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+          "time": "7h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "How a $1 Trillion Fund Thinks About Investing for Generations",
-          "summary": "GIC manages over $1 trillion in Singapore's currency reserves, with a mandate to invest globally across generations, not quarters. CEO Chow Kiat Lim explains how the fund thinks about AI, why it put $4.5 billion into Ant",
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "summary": "Iran will have no more income from oil by the end of the year for the first time in 47 years, CIA Director John Ratcliffe said Saturday, noting that economic pressure will increase on the country’s leadership to accede t",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/how-a-1-trillion-fund-thinks-about-investing-video",
-          "time": "4h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Miami Finance Growth Filling New Towers: BofA’s Kiremidjian",
-          "summary": "Seta Kiremidjian, head of global markets for Southern US at Bank of America. She spoke to Bloomberg’s Lisa Abramowicz at New Voices in Miami about the wealth migration into South Florida and how that growth is likely to ",
+          "title": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+          "summary": "After a humbling year of AI booms and busts, China’s top-performing fund managers are spreading their bets while keeping faith that the technology will mint new winners.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/miami-finance-growth-filling-new-towers-video",
-          "time": "4h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Americans Are Stacking Buy Now, Pay Later Loans",
-          "summary": "Bloomberg News reporter Josyana Joshua joins hosts Christina Ruffini and Tim Stenovec on Bloomberg This Weekend to explain how Americans are increasingly stacking buy now, pay later loans to cover everyday expenses, incl",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-05/americans-are-stacking-buy-now-pay-later-loans-video",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Arini Hedge Fund Losses Deepen to 35% After November Declines",
-          "summary": "Losses at Arini Capital Management’s main hedge fund continued in November, taking declines to 35% for the year, according to a person familiar with the matter.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/arini-hedge-fund-losses-deepen-to-35-after-november-declines",
-          "time": "5h ago",
+          "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+          "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+          "time": "10h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 19:41 UTC",
+      "updated": "Updated 08:23 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Ask HN: Where to Pivot from Here?",
+          "title": "I'm looking for a group to discuss CS and share growth and fun",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50776299"
+          "url": "https://news.ycombinator.com/item?id=50781750"
         },
         {
           "idx": 2,
-          "title": "Ask HN: 0 to 1 Market Research",
+          "title": "Ask HN: Which is the best harness for Qwen4 models?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50776204"
+          "url": "https://news.ycombinator.com/item?id=50781736"
         },
         {
           "idx": 3,
-          "title": "Ask HN: AI was supposed to give us time to think, do you have it?",
+          "title": "Ask HN: Where can I run a Racket program that generates 1T random characters?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775759"
+          "url": "https://news.ycombinator.com/item?id=50781582"
         },
         {
           "idx": 4,
-          "title": "Ask HN: Is anyone else sick of the relentless push for passkeys?",
+          "title": "Ask HN: Are PRs still the right way to review AI written code?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775547"
+          "url": "https://news.ycombinator.com/item?id=50780860"
         },
         {
           "idx": 5,
-          "title": "Tell HN: Main/master debacle still hurts 7 years later",
+          "title": "Doomscroll AI Papers – Rollai",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775530"
+          "url": "https://news.ycombinator.com/item?id=50780833"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "Ask HN: Where to Pivot from Here?",
-          "summary": "I started learning how to program computers some time around 2016. At the time, programming was a very lucrative profession that also made it possible to work remotely from the comfort of your own home, or to migrate abr",
+          "title": "I'm looking for a group to discuss CS and share growth and fun",
+          "summary": "I want to do something, but learning alone, from noon to midnight, facing a computer, studying documents left by those who came before, with teachers, friends, and team members all being AI—it's simply the least passiona",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50776299",
+          "url": "https://news.ycombinator.com/item?id=50781750",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Which is the best harness for Qwen4 models?",
+          "summary": "Which is the best harness for Qwen4 models? I've tried using qwen code and open code but they're not working as I'd expect across benchmarks. Which harness works best in your experience. Comments URL: https://news.ycombi",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50781736",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: 0 to 1 Market Research",
-          "summary": "First time founder - any pro tips about finding people to do market research? I'm building in the personal finance space and want to find savers, retirees, busy HENRYs (high income not rich yet) people to talk to about: ",
+          "title": "Ask HN: Where can I run a Racket program that generates 1T random characters?",
+          "summary": "I'm doing a computational experiment to simulate \"the infinite monkey theorem\" with a Racket code that produces randomly the 26 letters in the English alphabet plus the space character. The program matches words in Hamle",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50776204",
+          "url": "https://news.ycombinator.com/item?id=50781582",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: AI was supposed to give us time to think, do you have it?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=50775759 Points: 2 # Comments: 4",
+          "title": "Ask HN: Are PRs still the right way to review AI written code?",
+          "summary": "PR's were created before AI. They assume the person who opened it wrote the code and understands it, but that isn't always true anymore! I'm wondering how you guys are dealing with them now, and whether the concept of a ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775759",
-          "time": "2h ago",
+          "url": "https://news.ycombinator.com/item?id=50780860",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Is anyone else sick of the relentless push for passkeys?",
-          "summary": "Hello HN, Longtime lurker but I'm trying to engage a bit more with the community. While I have a couple of other discussions I'd like to have with you I'll start with the relentless push for passkeys I've observed by ser",
+          "title": "Doomscroll AI Papers – Rollai",
+          "summary": "Rollai, a platform for AI researchers and engineers to doomscroll and read out AI papers and manage them. Try it here: https://rollai.silisleek.com Comments URL: https://news.ycombinator.com/item?id=50780833 Points: 1 # ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775547",
-          "time": "2h ago",
+          "url": "https://news.ycombinator.com/item?id=50780833",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Tell HN: Main/master debacle still hurts 7 years later",
-          "summary": "Every day I have to spend time figuring out for a given repo what the default branch is. I hope somebody learned a lesson. Comments URL: https://news.ycombinator.com/item?id=50775530 Points: 2 # Comments: 3",
+          "title": "Fraudulent MDM Enrollment",
+          "summary": "My personal Samsung Galaxy S25 was fraudulently enrolled into Samsung Knox for Enterprise. I found references to the email address b2b.china@samsung.com, as well as verbiage about starting to use Chinese Apps among other",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775530",
-          "time": "2h ago",
+          "url": "https://news.ycombinator.com/item?id=50780608",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🧠 Community Wisdom: Missing the joy of building, career growth vs. financial stability, making AI cartoons for your kid",
-          "summary": "Community Wisdom 308",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-missing-the-joy",
-          "time": "2h ago",
+          "title": "Tell HN: OpenAI, please consider open-sourcing old models",
+          "summary": "OpenAI, please consider open-sourcing old models. What you had in the GPT-3 era was solid gold. Text completion language models which actually modeled language. They were great for writing, and extremely interesting to e",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50779755",
+          "time": "7h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "What's your optimal Claude model setting?",
-          "summary": "I find Opus 5.5 High is enough to do everything. It feels incredibly smart without burning through my token allocation too quickly. Comments URL: https://news.ycombinator.com/item?id=50775236 Points: 2 # Comments: 1",
+          "title": "Ask HN: Retro computers had BASIC. Should modern computers boot into AI?",
+          "summary": "Wouldn't having school computers boot directly into an AI vibe coding environment encourage students to create their own apps — especially if installing 3rd party apps were prohibited? Comments URL: https://news.ycombina",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775236",
-          "time": "3h ago",
+          "url": "https://news.ycombinator.com/item?id=50779744",
+          "time": "7h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Tell HN: Alan Kay's domain, squeakland.org, redirects to a suspicious website",
-          "summary": "His personal website, cited in his Wikipedia entry, redirected me to what looks like a Vietnamese sports streaming website. No idea of the malware or security risk. How is this practice not punishable by internet lashing",
+          "title": "Ask HN: When generating TLS certs is genrsa -aes256 ok?",
+          "summary": "I have a script to make TLS files for a postgres db. To make keys without requiring manual input using openssl genrsa -aes256 with 2048 bits for non-root and 4096 bits for root. AFAIK rsa is not PQ but unaffected by rece",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775153",
-          "time": "3h ago",
+          "url": "https://news.ycombinator.com/item?id=50779096",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: The next step after the commercialization of a technology?",
-          "summary": "Hi everyone, I'm the founder of a software startup from Taiwan. The reason I started this company was simply that I thought this wasn't that difficult, so why did everyone say it couldn't be done? I quit my job on impuls",
+          "title": "How to recover from secp256k1 breaking in crypto for bip32 wallets",
+          "summary": "How to recover from secp256k1 breaking in crypto for bip32 wallets: turns out, nothing needs to be done at this moment for users. https://gno.land/r/nym-nobody777/blog:p/quantum-ai-keys (validators will need to migrate a",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775020",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Do cryptographers trust they can prevent \"Harvest Now, Decrypt Later\"?",
-          "summary": "There is a broad consensus we should accelerate the transition to PQC when we build secure systems. Reasons are: It is an explicit recommendation of the NSA; some classic cryptography appears to be broken (most likely 25",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50775015",
-          "time": "3h ago",
+          "url": "https://news.ycombinator.com/item?id=50778727",
+          "time": "9h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-05T19:41:11.546Z"
+  "generatedAt": "2026-12-06T08:23:36.871Z"
 }
