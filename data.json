@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:39 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-          "src": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox"
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
         },
         {
           "idx": 2,
-          "title": "AI circular financing, mapped: is there an AI bubble?",
-          "src": "Hacker News Front",
-          "url": "https://ai-circular-economy.com/"
+          "title": "Move other lithium-ion. Thermal batteries are heating up.",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/"
         },
         {
           "idx": 3,
-          "title": "Beyond the Theorem Economy",
-          "src": "Hacker News Front",
-          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy"
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "src": "少数派",
+          "url": "https://sspai.com/post/120201"
         },
         {
           "idx": 4,
-          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-          "src": "The Verge",
-          "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+          "title": "Ten years ago I asked HN for help",
+          "src": "Hacker News Front",
+          "url": "https://news.ycombinator.com/item?id=50805617"
         },
         {
           "idx": 5,
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "src": "The Verge",
-          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "src": "Hacker News Front",
+          "url": "https://carol-lyh.github.io/Jeveration/"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "Lego is beginning to ship 3D-printed parts, like this working clock gearbox",
-          "summary": "The clock’s arms turn at different rates. | Image: Lego The Lego Smart Brick might not be the true technological marvel that The Lego Group's rolling out this year. The company's beginning to produce new Lego bricks that",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "AI circular financing, mapped: is there an AI bubble?",
-          "summary": "Article URL: https://ai-circular-economy.com/ Comments URL: https://news.ycombinator.com/item?id=50802529 Points: 28 # Comments: 22",
-          "source": "Hacker News Front",
-          "url": "https://ai-circular-economy.com/",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Beyond the Theorem Economy",
-          "summary": "Previous writing by David Bessis includes his article “The fall of the theorem economy” (https://davidbessis.substack.com/p/the-fall-of-the-theorem-economy) which was widely shared in mathematical circles. In this time o",
-          "source": "Hacker News Front",
-          "url": "https://davidbessis.substack.com/p/beyond-the-theorem-economy",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
-          "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
-          "summary": "NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to study exoplanets, dark matter, and dark energy. They include a 10-gigapixel image of the center of the Milky Way,",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Instinct and DoorDash team up for agent-led deliveries",
-          "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+          "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting th",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-          "time": "1h ago",
+          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "The Verge’s 2026 fitness and wellness gift guide",
-          "summary": "We could all use a hand when it comes to being more mindful about our health and fitness. The holidays provide plenty of reasons to focus on wellness in body and mind, and a good gift can be just the thing to spur a new ",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1021241/best-fitness-wellness-gifts-2026",
+          "title": "Move other lithium-ion. Thermal batteries are heating up.",
+          "summary": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "社区速递 169｜派友十一月买了什么好东西与《GTA 6》首发投票",
+          "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。上周社区速递 ...查看全文",
+          "source": "少数派",
+          "url": "https://sspai.com/post/120201",
           "time": "2h ago",
           "tags": [],
-          "market": "欧美"
+          "market": "中国"
         },
         {
-          "title": "Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’",
-          "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+          "title": "Ten years ago I asked HN for help",
+          "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering ",
+          "source": "Hacker News Front",
+          "url": "https://news.ycombinator.com/item?id=50805617",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-          "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to sho",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
+          "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+          "summary": "Article URL: https://carol-lyh.github.io/Jeveration/ Comments URL: https://news.ycombinator.com/item?id=50805459 Points: 49 # Comments: 5",
+          "source": "Hacker News Front",
+          "url": "https://carol-lyh.github.io/Jeveration/",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-          "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "title": "Asked coding agents to record the problems while working, they recorded nothing",
+          "summary": "Article URL: https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ Comments URL: https://news.ycombinator.com/item?id=50805448 Points: 13 # Comments: 1",
+          "source": "Hacker News Front",
+          "url": "https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/",
           "time": "3h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "我的 2026 年度好物",
+          "summary": "完美的商品并不存在。查看全文",
+          "source": "少数派",
+          "url": "https://sspai.com/post/120162",
+          "time": "4h ago",
+          "tags": [],
+          "market": "中国"
+        },
+        {
+          "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+          "summary": "Article URL: https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593 Comments URL: https://news.ycombinator.com/item?id=50805124 Points: 0 # Comments: 0",
+          "source": "Hacker News Front",
+          "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+          "time": "4h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "source": "少数派",
+          "url": "https://sspai.com/post/120065",
+          "time": "8h ago",
+          "tags": [],
+          "market": "中国"
+        },
+        {
+          "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "summary": "Article URL: https://zhoujingyu.com/nedo/ Comments URL: https://news.ycombinator.com/item?id=50803387 Points: 128 # Comments: 14",
+          "source": "Hacker News Front",
+          "url": "https://zhoujingyu.com/nedo/",
+          "time": "9h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:39 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
+          "title": "Post-quantum SSH on the Hub",
+          "src": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/ssh-post-quantum"
+        },
+        {
+          "idx": 2,
           "title": "Harness Adapters for All, Now!",
           "src": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/harness-adapters-for-all"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "title": "Expanding AI access for California’s public servants",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/expanding-ai-access-california-government"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "title": "Ash: a leading Physical AI model built for the edge",
           "src": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
-        },
-        {
-          "idx": 5,
-          "title": "Sierra completes 3 months of work in 2 days with Codex",
-          "src": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
         }
       ],
       "aiBrief": {
@@ -274,6 +274,15 @@
       },
       "news": [
         {
+          "title": "Post-quantum SSH on the Hub",
+          "summary": "",
+          "source": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/ssh-post-quantum",
+          "time": "11h ago",
+          "tags": [],
+          "market": null
+        },
+        {
           "title": "Harness Adapters for All, Now!",
           "summary": "",
           "source": "HuggingFace Daily",
@@ -287,7 +296,7 @@
           "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -353,15 +362,6 @@
           "time": "4d ago",
           "tags": [],
           "market": null
-        },
-        {
-          "title": "Pillsbury is rethinking access to its collective legal knowledge",
-          "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/pillsbury",
-          "time": "4d ago",
-          "tags": [],
-          "market": null
         }
       ]
     },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:39 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss"
+          "title": "Airline fuel bills to hit record $440bn in 2027",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1"
         },
         {
           "idx": 2,
-          "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
-          "src": "FT World",
-          "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1"
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 3,
-          "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss"
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 4,
-          "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss"
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss"
+          "title": "The War Room newsletter: Encode the laws of war into killer robots",
+          "src": "The Economist",
+          "url": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "NASA reveals breathtaking first images from Roman Space Telescope",
-          "summary": "NASA has released the first images from its Roman Space Telescope, showing the Milky Way's heart and distant galaxies.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope?traffic_source=rss",
+          "title": "Airline fuel bills to hit record $440bn in 2027",
+          "summary": "Combined profits for industry expected to fall by more than a third next year to $14bn because of Iran crisis",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/d4712f1f-dcd4-4ccc-b743-28a111f50c59?syn-25a6b1a6=1",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Embryo research limit should be extended to 30 days, says UK bioethics body",
-          "summary": "Nuffield Council argues that scientific and medical benefits could follow if 14-day rule is relaxed",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/49e2d81c-a324-47c6-9d10-ab733a393986?syn-25a6b1a6=1",
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-          "summary": "Iran's top diplomat calls for a deal that ensures 'real peace' and warns the country is prepared to fight back hard.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
+          "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+          "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-          "summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "The War Room newsletter: Encode the laws of war into killer robots",
+          "summary": "Kenneth Cukier, our deputy executive editor, makes the case for humane autonomous weapons",
+          "source": "The Economist",
+          "url": "https://www.economist.com/international/2026/12/08/the-war-room-newsletter-encode-the-laws-of-war-into-killer-robots",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "AfD loses first vote to put far-right party in control of German state",
+          "summary": "Ulrich Siegmund, the AfD's 36-year-old candidate, got 41 votes, only one short of a majority in the 83-seat assembly.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Letter bombs fuel fears over dissident Irish republicans",
+          "summary": "New IRA suspected of being behind packages sent to British army base and Northern Irish police officer’s home",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/6d1b4fe4-9dad-47b7-a66e-1ac8a6633c17?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "FirstFT: Chinese smugglers reroute AI chips through Europe",
+          "summary": "Also in today’s newsletter: New York Times sues Grok owner SpaceX and Trump threatens to withdraw troops from Europe if government shuts down",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/bcdd712b-0dd4-4293-abfa-90f1380ab106?syn-25a6b1a6=1",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-          "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
+          "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
+          "summary": "Israel’s ultra-Orthodox United Torah Judaism party is in talks with Gadi Eisenkot to join his government.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "MPs back legislation to overhaul Brexit and align UK with some EU rules",
-          "summary": "Conservatives and Reform UK fail with attempt to block bill that enacts Andy Burnham’s deal to partially reset Britain’s relations with the bloc",
+          "title": "Audi clashes with workers over plan to cut 12,500 jobs",
+          "summary": "Workers fight proposed factory closures in Germany but have backed a plan for the VW subsidiary to open a new US plant",
           "source": "FT World",
-          "url": "https://www.ft.com/content/a8daa3ef-3553-46d1-99c9-f6f2a4e0a32d?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/9a8bdfaf-c81c-4391-8c8f-f61e394fbd02?syn-25a6b1a6=1",
           "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-          "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "UK users face ID checks on social media sites to stop under-16s bypassing ban",
-          "summary": "Age checks using passport or bank details will be required after weak enforcement undermined proscription in Australia",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/b1292c0a-b98a-477c-b8b7-45fbc74c1cfa?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Lebanese army fires tear gas at Hezbollah supporters",
-          "summary": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Japanese trading house buys Gen Z wellness brand Kitsch",
-          "summary": "Berkshire Hathaway-backed Marubeni to pay more than $650mn for 85% stake",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/b4581536-da25-4b4d-aef3-615679100f40?syn-25a6b1a6=1",
-          "time": "2h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:39 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:40 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "China Repeats Vow to Support Stocks, Real Estate",
+          "title": "India’s UPL Scraps Restructuring Deal, to Buy Investor’s Stakes",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes"
         },
         {
           "idx": 2,
-          "title": "Australian Business Confidence Deteriorates as Economy Weakens",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens"
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
         },
         {
           "idx": 3,
-          "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
+          "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings"
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff"
         },
         {
           "idx": 4,
-          "title": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
+          "title": "Bonds More Favorable Than Stocks in 2027, Says BNY’s Gude",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bny-s-gude-sees-bonds-more-favorable-than-stocks-in-2027-video"
         },
         {
           "idx": 5,
-          "title": "Australia Sues China-Linked Rare Earth Firm Investors",
+          "title": "A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "China Repeats Vow to Support Stocks, Real Estate",
-          "summary": "China’s ruling Communist Party Politburo has pledged fresh support for the stock market, the struggling real estate sector and employment ahead of 2027. Bloomberg's Stephen Engle has more. (Source: Bloomberg)",
+          "title": "India’s UPL Scraps Restructuring Deal, to Buy Investor’s Stakes",
+          "summary": "Indian agrochemical maker UPL Ltd. scrapped a restructuring plan announced in February, citing market volatility, geopolitical uncertainty and stakeholder feedback, and agreed to buy out minority investor Upswing Trust’s",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-08/china-repeats-vow-to-support-stocks-real-estate-video",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/india-s-upl-scraps-restructuring-deal-to-buy-investor-s-stakes",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Australian Business Confidence Deteriorates as Economy Weakens",
-          "summary": "Australian business sentiment declined in November, weighed down by higher borrowing costs, global uncertainty and price pressures against the backdrop of a weakening economy.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-08/australian-business-confidence-deteriorates-as-economy-weakens",
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "summary": "Futures point to a modest rebound on Wall Street following latest bout of volatility for AI trade",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Taiwan Leveraged ETFs Surge on Retail Demand, Fueling Swings",
-          "summary": "Assets in Taiwan’s leveraged exchange-traded funds have more than quadrupled this year on strong retail demand, raising the risk of heightened stock-market volatility.",
+          "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
+          "summary": "Concern over hacks has sent cybersecurity ETF up 82% this year.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-leveraged-etfs-surge-on-retail-demand-fueling-swings",
-          "time": "1h ago",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Japan’s Revised Data Show Deeper Contraction on Weaker Exports",
-          "summary": "Japan’s economy contracted more sharply than initially estimated in the third quarter, as weaker exports and a larger drag from inventories offset stronger business investment.",
+          "title": "Bonds More Favorable Than Stocks in 2027, Says BNY’s Gude",
+          "summary": "Ella Gude, head of investment strategy and asset allocation at BNY Advisors, sees an environment in the year ahead that is “less favorable for upside” in stocks and expects bonds to “play more of a traditional role next ",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-economic-contraction-confirmed-on-weak-net-exports",
-          "time": "1h ago",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/bny-s-gude-sees-bonds-more-favorable-than-stocks-in-2027-video",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Australia Sues China-Linked Rare Earth Firm Investors",
-          "summary": "Australia is suing China-linked investors in its latest bid to force them to sell their stake in a rare earth miner Northern Minerals Ltd., a move the government says is to protect national security.",
+          "title": "A Venezuelan Outcast Is Chasing Redemption as Trump’s Oil Man",
+          "summary": "With political change looming in Caracas and Washington, Alejandro Betancourt, Venezuela’s new oil titan, is spending billions to make his US-backed Nabep too big to fail. Patricia Garip reports. (Source: Bloomberg)",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-          "time": "1h ago",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man-mxel9eex",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Latest Oil Market News and Analysis for Dec. 8",
-          "summary": "Oil dropped for a fourth day as resilient crude exports from the Persian Gulf outweighed escalating attacks on tankers.",
+          "title": "Trafigura Profits Soared 213% as Iran War Drove Trading Boom",
+          "summary": "Trafigura Group’s profits more than tripled to a record high, making the commodity trading house one of the main beneficiaries of a historic moneymaking boom driven by the Iran war.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-          "time": "1h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Asian Stocks Drop on AI Trade Woes, Oil Declines: Markets Wrap",
-          "summary": "Asian stocks fell for a third straight day as deepening turmoil at Nvidia Corp. further eroded confidence in the artificial intelligence trade.",
+          "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+          "summary": "A succession of computer system hacks by artificial intelligence agents and tools is raising concerns about the safety of the emerging technology and weighing on many stocks linked to the AI trade. Yet one group stands o",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap",
-          "time": "2h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "The City must be freed to function",
-          "summary": "Reasonable people can disagree on the shape and size of regulation, but it is difficult to deny that the system is not working",
+          "title": "Kenya Secures $251 Million Yuan Loan From China to Fund Highway",
+          "summary": "Kenya signed a yuan-denominated loan to widen a thoroughfare in its capital city, the latest financing it’s booking in the Chinese currency as it diversifies funding away from the dollar.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/kenya-secures-251-million-yuan-loan-from-china-to-fund-highway",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "CVC, Modivo Plan Off-Price Venture to Build European Champion",
+          "summary": "Private equity group CVC Capital Partners is in talks with Modivo SA to turn the Polish footwear and clothing retailer’s 5 billion zloty ($1.2 billion) off-price business into a European leader.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/cvc-modivo-plan-off-price-venture-to-build-european-champion",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Alphaville LLC releases its 2027 Outlook",
+          "summary": "Years for no fears",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/0f2d8ad1-d32e-43dc-a91d-e8649768edce?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Tories promise stamp duty cut on shares and Isa shake-up",
-          "summary": "Party leader Kemi Badenoch and shadow chancellor Andrew Griffith are trying to win back support in the City of London",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/1aa9c0a7-a336-4332-8661-b290ff6da497?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Nvidia shares fall 6% after delay to quarterly report",
-          "summary": "Chipmaker’s declines put pressure on US tech stocks",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/54af2c26-88e7-4e4a-8371-a02648bab32a?syn-25a6b1a6=1",
-          "time": "3h ago",
+          "url": "https://www.ft.com/content/f27f4db9-2e28-4cd5-ac78-ee364b0d7e69",
+          "time": "1h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 00:58 UTC",
+      "updated": "Updated 11:40 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50801818"
+          "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+          "src": "Stratechery",
+          "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/"
         },
         {
           "idx": 2,
-          "title": "Wazza OS – Talk to your agents. Watch them work in real apps (Linux)",
+          "title": "Ask HN: Have you had your Antigravity suspended?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50801102"
+          "url": "https://news.ycombinator.com/item?id=50806286"
         },
         {
           "idx": 3,
-          "title": "Ask HN: (Corporate) What's Your Monthly AI Token Budget?",
+          "title": "Let's discuss DL model and system optimization for real-time latency",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50800530"
+          "url": "https://news.ycombinator.com/item?id=50806205"
         },
         {
           "idx": 4,
-          "title": "Ask HN: Where OpenAI's planned Git repository went?",
+          "title": "Ask HN: What are you changing in your setup after the NSA PQC advisory?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50800485"
+          "url": "https://news.ycombinator.com/item?id=50806181"
         },
         {
           "idx": 5,
-          "title": "Tell HN: Mux is now unsuitable for most video, no AI training opt-out",
+          "title": "Support of prediction, forecasting, analytical questions",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50799475"
+          "url": "https://news.ycombinator.com/item?id=50805977"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "99.84% browser agent accuracy on WebVoyager (highest to date)",
-          "summary": "Hellooo HN!!! AutoCua (Automatic Computer Use Agent) is an opensource CUA ecosystem. Today we completed our benchmark and scored 99.84% accuracy on WebVoyager the highest recorded to date, (surpassing the previous record",
+          "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+          "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+          "source": "Stratechery",
+          "url": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Have you had your Antigravity suspended?",
+          "summary": "I had 5 accounts on antigravity Gemini ultra. Used primarily for nonprofit OCR and translation work at SourceLibrary.org All suspended Dec 3. I guess because it was operated via Claude — and maxing account weeks. Now hyd",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50801818",
+          "url": "https://news.ycombinator.com/item?id=50806286",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Let's discuss DL model and system optimization for real-time latency",
+          "summary": "Very open-ended but let's see what things bugged you recently. Comments URL: https://news.ycombinator.com/item?id=50806205 Points: 1 # Comments: 1",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50806205",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: What are you changing in your setup after the NSA PQC advisory?",
+          "summary": "Following the NSA's Dec 2nd advisory, the joint statement from major tech companies, Chrome's plan to stop trusting P-256 non-leaf certificates in March 2027, and OpenSSH switching its default to P-384, it's clear someth",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50806181",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Support of prediction, forecasting, analytical questions",
+          "summary": "Hello, I am cofounder of open source BI Helical Insight. With our 7.1 release we have also launched ability to ask more deep research questions like prediction, forecasting, what-if analysis, decision making questions et",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50805977",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Wazza OS – Talk to your agents. Watch them work in real apps (Linux)",
-          "summary": "Wazza OS is a Linux app that gives AI agents a computer of their own: a virtual machine with real apps in it. Excel and Google Sheets, Gmail and Teams, VSCodium, Blender, and any Linux app that runs on Ubuntu. • Parallel",
+          "title": "Wiring a model into your own backtest loop",
+          "summary": "Notes on giving an LLM a read-only backtest tool so it reasons over real results instead of hallucinating numbers. Hypothetical backtest - Not financial advice More on this at Quandora: https://www.quandora.ai/ Comments ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50801102",
+          "url": "https://news.ycombinator.com/item?id=50805713",
           "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: (Corporate) What's Your Monthly AI Token Budget?",
-          "summary": "Where I work (cyber security), we each get a $750 monthly budget for AI usage, but there's a strong expectation that we should be spending more. We had a new hire today who previously worked at a large entertainment comp",
+          "title": "Ten years ago I asked HN for help",
+          "summary": "2016: https://news.ycombinator.com/item?id=13134183 2018: https://news.ycombinator.com/item?id=17745688 10 years ago today, I posted on here because I didn't know what else to do. I graduated with a software engineering ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50800530",
+          "url": "https://news.ycombinator.com/item?id=50805617",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: How to deal with AIs that pretend to be humans?",
+          "summary": "As a maintainer of a somewhat popular software product, I've started seeing an odd new thing: We occasionally get Github issues that seem to be AI generated. They are asking for help with some task that they apparently c",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50805391",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Has Anyone found any method to make LuaLaTeX Templates compile faster?",
+          "summary": "I have developed accessibile LaTeX templates for some USA university dissertation but it takes a lot of time for the pdf compilation and requires overleaf paid plan. Is there any way to make that compile faster? Comments",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50805328",
           "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Where OpenAI's planned Git repository went?",
-          "summary": "Around March this year, there were reports of OpenAI building a GitHub competitor. https://www.unite.ai/openai-developing-github-rival-that-could-challenge-its-biggest-investor/ Does anyone know if this is still worked o",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50800485",
+          "title": "UX Conference March Announced (Mar 15 - Mar 26)",
+          "summary": "Take up to 5 in-depth training courses, teaching user experience best practices for successful design. Training focused on long-lasting skills for UX professionals. March 15 - March 26, 2026.",
+          "source": "Nielsen Norman",
+          "url": "https://www.nngroup.com/training/march/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
           "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Tell HN: Mux is now unsuitable for most video, no AI training opt-out",
-          "summary": "As of November 30, Mux (https://mux.com) now offers no opt-out for AI training on their video. https://www.mux.com/terms#32-model-training They're being pretty cagey with it, they will let you opt out of \"generative\" tra",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50799475",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: What won't be eaten by AI?",
-          "summary": "Programming, mathematics, and soon it seems biology too. It seems inevitable that for any domain built on systems and information, AI will reach superhuman levels. Will everything just be AI projects in the future? What ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50799316",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Thank You HN: Six Years of Mathematics",
-          "summary": "Six years ago, the HN comment https://news.ycombinator.com/item?id=22407624 inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away f",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50798828",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: What's This Fir?",
-          "summary": "Why the fuck does my goddamn iphone STILL in 2026 (which, let's be honest, technologically speaking might as well be 2036) still fucking think it's reasonable to suggest -- insist even -- that \"what's this fir\" is great ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50798810",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "AI slop is the new AI hallucination but then what?",
-          "summary": "AI hallucinates. I no longer hear this complaint from pro-model users AI produces slop. I wonder how long until I no longer hear this complain from super-model users AI doesn't see the big picture. Will this be the next ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50798793",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Google stop showing my new site after 12 days, why?",
-          "summary": "What could be wrong? I launched the site on november 9. On november 11 impressions started, about 2500 a day on average, and from 11th to he 24th I got 22k impressions and 62 clicks. I thought, how great it is going, I c",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50798770",
-          "time": "6h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-08T00:58:43.387Z"
+  "generatedAt": "2026-12-08T11:40:07.880Z"
 }
