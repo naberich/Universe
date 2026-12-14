@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-          "src": "Hacker News Front",
-          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/"
+          "title": "Stack Overflow’s boss insists it isn’t dying",
+          "src": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex"
         },
         {
           "idx": 2,
-          "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
+          "title": "First Love is the most charming synth I’ve played in a long time",
           "src": "The Verge",
-          "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend"
+          "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on"
         },
         {
           "idx": 3,
-          "title": "Apple's password reset is offline with error 503",
+          "title": "Falsehoods programmers believe about fonts (2018)",
           "src": "Hacker News Front",
-          "url": "https://iforgot.apple.com/"
+          "url": "https://github.com/RoelN/Font-Falsehoods"
         },
         {
           "idx": 4,
-          "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+          "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
           "src": "Hacker News Front",
-          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat"
+          "url": "https://github.com/skillland-io/skill-validator"
         },
         {
           "idx": 5,
-          "title": "Disappearing White Christmas",
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
           "src": "Hacker News Front",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+          "url": "https://status.hashicorp.com"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B",
-          "summary": "Article URL: https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/ Comments URL: https://news.ycombinator.com/item?id=50875995 Points: 125 # Comments: 38",
-          "source": "Hacker News Front",
-          "url": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
-          "time": "just now",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Dune vs. Avengers is a fight for the soul of blockbuster movies",
-          "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our subscribers'",
+          "title": "Stack Overflow’s boss insists it isn’t dying",
+          "summary": "Today, I’m talking with Stack Overflow CEO Prashanth Chandrasekar. It’s Prasanth’s third time on the show, and it’s fair to say our conversations about what Stack Overflow is and who it’s for have been radically differen",
           "source": "The Verge",
-          "url": "https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend",
+          "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
           "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Apple's password reset is offline with error 503",
-          "summary": "Article URL: https://iforgot.apple.com/ Comments URL: https://news.ycombinator.com/item?id=50875702 Points: 11 # Comments: 1",
+          "title": "First Love is the most charming synth I’ve played in a long time",
+          "summary": "First Love is undeniably adorable. | Photo: Terrence O’Brien / The Verge The first instrument from Reykjavik-based Love Synthesizers is a bit strange-looking. There's no keyboard, just a large touchscreen with a handful ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055401/first-love-synthesizer-hands-on",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Falsehoods programmers believe about fonts (2018)",
+          "summary": "Article URL: https://github.com/RoelN/Font-Falsehoods Comments URL: https://news.ycombinator.com/item?id=50889875 Points: 17 # Comments: 17",
           "source": "Hacker News Front",
-          "url": "https://iforgot.apple.com/",
+          "url": "https://github.com/RoelN/Font-Falsehoods",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-          "summary": "Article URL: https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat Comments URL: https://news.ycombinator.com/item?id=50875205 Points: 48 # Comments: 26",
+          "title": "Show HN: An open-source linter for SKILL.md where every rule quotes the docs",
+          "summary": "Agent skills (SKILL.md for Claude Code, Codex, Cursor) have a loose format and nothing checks them. This is an MIT linter with 61 rules, and each one quotes the spec or vendor docs it's based on. Try it: npx -p @skilllan",
           "source": "Hacker News Front",
-          "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+          "url": "https://github.com/skillland-io/skill-validator",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "HashiCorp HCP Terraform is still down after the weekend",
+          "summary": "Article URL: https://status.hashicorp.com Comments URL: https://news.ycombinator.com/item?id=50889233 Points: 65 # Comments: 43",
+          "source": "Hacker News Front",
+          "url": "https://status.hashicorp.com",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Disappearing White Christmas",
-          "summary": "Article URL: https://www.adriankrebs.ch/blog/white-christmas/ Comments URL: https://news.ycombinator.com/item?id=50874752 Points: 101 # Comments: 60",
+          "title": "DeepSeek-v4.1-Flash-1214",
+          "summary": "Article URL: https://api-docs.deepseek.com/zh-cn/updates/ Comments URL: https://news.ycombinator.com/item?id=50889013 Points: 593 # Comments: 291",
           "source": "Hacker News Front",
-          "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+          "summary": "Article URL: https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/ Comments URL: https://news.ycombinator.com/item?id=50888828 Points: 23 # Comments: 24",
+          "source": "Hacker News Front",
+          "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+          "summary": "I used this in https://classy.md initially and thought I'd reuse it in other places. Kind of silly, but it helps me get in the zone when I'm writing. Comments URL: https://news.ycombinator.com/item?id=50888820 Points: 30",
+          "source": "Hacker News Front",
+          "url": "https://clackety.hunvreus.workers.dev/",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The best games of 2026",
+          "summary": "Any discussion of video games in the year 2026 changed completely on November 19th, when a Grand Theft Auto VI-shaped shadow descended over the industry and much of pop culture. Since then, it's been nearly impossible to",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/entertainment/1048609/best-games-2026",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Tracing PostgreSQL Production Builds with eBPF and Dwarf",
-          "summary": "Article URL: https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html Comments URL: https://news.ycombinator.com/item?id=50874099 Points: 30 # Comments: 0",
+          "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+          "summary": "Article URL: https://tadhglewis.dev/github-sponsors-not-paid/ Comments URL: https://news.ycombinator.com/item?id=50888574 Points: 752 # Comments: 109",
           "source": "Hacker News Front",
-          "url": "https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html",
-          "time": "5h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Oxford Handbooks",
-          "summary": "Article URL: https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk Comments URL: https://news.ycombinator.com/item?id=50873458 Points: 59 # Comments: 37",
-          "source": "Hacker News Front",
-          "url": "https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk",
-          "time": "7h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Memory safe C and C++, checked at compile time",
-          "summary": "Article URL: https://safe-c-project.github.io/ Comments URL: https://news.ycombinator.com/item?id=50873078 Points: 234 # Comments: 127",
-          "source": "Hacker News Front",
-          "url": "https://safe-c-project.github.io/",
-          "time": "8h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "RScode: A VSCode Clone in Rust",
-          "summary": "Article URL: https://github.com/rokartur/rscode Comments URL: https://news.ycombinator.com/item?id=50872936 Points: 118 # Comments: 83",
-          "source": "Hacker News Front",
-          "url": "https://github.com/rokartur/rscode",
-          "time": "9h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-          "summary": "Article URL: https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md Comments URL: https://news.ycombinator.com/item?id=50872883 Points: 131 # Comments: 19",
-          "source": "Hacker News Front",
-          "url": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-          "time": "9h ago",
+          "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+          "time": "3h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,7 +194,7 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
@@ -205,27 +205,27 @@
         },
         {
           "idx": 2,
+          "title": "Easing power grid congestion",
+          "src": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+        },
+        {
+          "idx": 3,
           "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
           "src": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
           "src": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/training-swarms-part-2"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
           "src": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/hf-s3ream"
-        },
-        {
-          "idx": 5,
-          "title": "The Open Data Behind Nemotron Models",
-          "src": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
         }
       ],
       "aiBrief": {
@@ -278,7 +278,16 @@
           "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "time": "1d ago",
+          "time": "2d ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Easing power grid congestion",
+          "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -287,7 +296,7 @@
           "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -296,7 +305,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -305,7 +314,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/hf-s3ream",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -314,7 +323,16 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "time": "2d ago",
+          "time": "3d ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Accurate, robust transcription for real-world audio",
+          "summary": "",
+          "source": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -323,7 +341,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "time": "2d ago",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
@@ -332,7 +350,7 @@
           "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/investing-in-san-francisco-housing",
-          "time": "2d ago",
+          "time": "4d ago",
           "tags": [],
           "market": null
         },
@@ -341,25 +359,7 @@
           "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/honoring-human-rights-defenders",
-          "time": "2d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Additional privacy information for Australian users",
-          "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/policies/au-privacy-information",
-          "time": "3d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-          "summary": "",
-          "source": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "time": "3d ago",
+          "time": "4d ago",
           "tags": [],
           "market": null
         }
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Malcolm X: Justice by any means",
+          "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss"
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1"
         },
         {
           "idx": 3,
-          "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss"
+          "title": "North Sea oil is now in the hands of the B-team",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1"
         },
         {
           "idx": 4,
-          "title": "How war is reshaping business, trade and the economy in Sudan",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss"
+          "title": "Burnham must avoid the consensus trap on social care",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "Serbia mourns as factory explosions death toll rises to 13",
+          "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "Malcolm X: Justice by any means",
-          "summary": "From a troubled youth to an influential leader whose life and assassination reshaped Black politics in the US.",
+          "title": "France’s Greens back Mélenchon: Can they reshape the 2027 presidential race?",
+          "summary": "The Greens' decision to back Mélenchon is not going to be a game-changer, analysts say.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/13/malcolm-x-justice-by-any-means?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/14/frances-greens-back-melenchon-can-they-reshape-the-2027-presidential-race?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Mamelodi Sundowns vs PSG: All to know about the Intercontinental Cup final",
-          "summary": "South African side beat Brazil’s Palmeiras 5-4 on penalties to set up final with holders PSG.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/13/mamelodi-sundowns-vs-psg-all-to-know-about-the-intercontinental-cup-final?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Why Hezbollah explosives case triggered Beirut street protests and crisis",
-          "summary": "Hezbollah is worried the referral of the case is 'existential', analysts say.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/13/why-hezbollah-explosives-case-triggered-beirut-street-protests-and-crisis?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "How war is reshaping business, trade and the economy in Sudan",
-          "summary": "Companies in Sudan are struggling to do business in a country divided by war.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Serbia mourns as factory explosions death toll rises to 13",
-          "summary": "Three days of mourning begin after blasts near Belgrade also injure more than 1,700 people.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "‘Sheer luck we’re still alive’: Serbia blast survivors recall shock, horror",
-          "summary": "Scenes of destruction for kilometres around the blast site, as shaken communities wonder when they can return home.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/sheer-luck-were-still-alive-serbia-blast-survivors-recall-shock-horror?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Nigerian presidential candidate survives assassination attempt, party says",
-          "summary": "Former Vice President Atiku Abubakar is set to challenge President Bola Tinubu in January's election.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/nigerian-presidential-candidate-survives-assassination-attempt-party-says?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "How AI deepfakes are being used against Arab women",
-          "summary": "Arab women say they have few legal protections when deepfakes are used against them.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/13/how-ai-deepfakes-are-being-used-against-arab-women?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "A year of unintended consequences",
-          "summary": "2026 is a reminder of how simplistic and well-intentioned policies can boomerang",
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+          "summary": "Wall Street rebounds at start of last full trading week of 2026",
           "source": "FT World",
-          "url": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "A desperately needed reset in Israel",
-          "summary": "Gadi Eisenkot has promised a fresh chapter for the country. He needs to deliver",
+          "title": "North Sea oil is now in the hands of the B-team",
+          "summary": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
           "source": "FT World",
-          "url": "https://www.ft.com/content/4dc32aaf-91bb-40fb-96cb-74752f35e4fa?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Burnham must avoid the consensus trap on social care",
+          "summary": "The proposed new National Care Service must be set up this parliament",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/25537a16-34ea-4e36-9df9-dc1d09f9016e?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "After Milwaukee: Why censoring violent manifestos can stop copycat attacks",
+          "summary": "Experts said it was beneficial to restrict the spread of violent manifestos - hateful writing can radicalise people.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/14/after-milwaukee-censoring-violent-manifestos-could-stop-copycat-attacks?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Serbia blast is latest at a European arms factory: What’s going on?",
+          "summary": "Spate of fires and explosions at European arms factories raises concerns over sabotage.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/serbia-blast-is-latest-at-a-european-arms-factory-whats-going-on?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+          "summary": "Jerusalem Daily: Israel’s new government to investigate October 7 attacks",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/jerusalem-daily-israels-new-government-to-investigate-october-7-attacks?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Nigeria is world's second-deadliest conflict nation after Ukraine - report",
+          "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Drone attack on Sudan’s capital Khartoum kills one",
+          "summary": "Sudanese military says drones were launched by the paramilitary Rapid Support Forces from Ethiopian territory.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/14/drone-attack-on-sudans-capital-khartoum-kills-one?traffic_source=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         }
@@ -549,38 +549,38 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
           "idx": 1,
+          "title": "微视频｜“新”在中国",
+          "src": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm"
+        },
+        {
+          "idx": 2,
           "title": "疫情防控措施优化 各地复商复市进行时",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207168.htm"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "title": "国家卫健委发布新冠病毒疫苗第二剂次加强免疫接种实施方案",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207117.htm"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础病加重，何时需要去就医……【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207057.htm"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "title": "老年人现在打疫苗晚不晚？受基础病影响的能不能打？独居老人是否有必要接种？【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207047.htm"
-        },
-        {
-          "idx": 5,
-          "title": "为什么不再公布无症状感染者相关信息？中疾控专家解读",
-          "src": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207083.htm"
         }
       ],
       "aiBrief": {
@@ -627,6 +627,15 @@
         ]
       },
       "news": [
+        {
+          "title": "微视频｜“新”在中国",
+          "summary": "新时代的中国，日新月异。",
+          "source": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
+          "time": "recent",
+          "tags": [],
+          "market": null
+        },
         {
           "title": "疫情防控措施优化 各地复商复市进行时",
           "summary": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。",
@@ -707,15 +716,6 @@
           "time": "recent",
           "tags": [],
           "market": null
-        },
-        {
-          "title": "微视频｜“新”在中国",
-          "summary": "新时代的中国，日新月异。",
-          "source": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
-          "time": "recent",
-          "tags": [],
-          "market": null
         }
       ]
     },
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Israel’s New Government Faces Netanyahu Protests",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video"
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1"
         },
         {
           "idx": 2,
-          "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
-          "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video"
+          "title": "North Sea oil is now in the hands of the B-team",
+          "src": "FT Markets",
+          "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1"
         },
         {
           "idx": 3,
-          "title": "San Francisco Rents Surge 22% Amid AI Boom",
+          "title": "Eight Ways The Global Economy Could Be Upended In 2027",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video"
         },
         {
           "idx": 4,
-          "title": "G20 Summit Faces Low Expectations for Progress",
+          "title": "Batista Family to Take JBS’s Top Seats Despite Investor Pushback",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/batista-family-to-take-jbs-s-top-seats-despite-investor-pushback"
         },
         {
           "idx": 5,
-          "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
+          "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Israel’s New Government Faces Netanyahu Protests",
-          "summary": "Bloomberg News Middle East correspondent Dan Williams tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how former Israeli Prime Minister Benjamin Netanyahu is mobilizing opposition to Gadi Eisenkot’s new gove",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/israel-s-new-government-faces-netanyahu-protests-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Mastercard’s Meyer Sees Global Growth Accelerating in 2027",
-          "summary": "Michelle Meyer of the Mastercard Economics Institute tells Bloomberg This Weekend hosts David Gura and Lisa Mateo why she expects global economic growth to accelerate to 3.5% in 2027 as inflation moderates and consumers ",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/mastercard-s-meyer-sees-global-growth-accelerating-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "San Francisco Rents Surge 22% Amid AI Boom",
-          "summary": "Bloomberg News reporter Sarah Holder tells Bloomberg This Weekend hosts David Gura and Lisa Mateo how the AI wealth boom, fueled in part by Anthropic’s IPO, is reshaping San Francisco’s housing market as median rents ris",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/san-francisco-rents-surge-22-amid-ai-boom-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "G20 Summit Faces Low Expectations for Progress",
-          "summary": "Dan Tannebaum, Partner at Oliver Wyman and Senior Fellow at the Atlantic Council, joins Bloomberg This Weekend host Christina Ruffini to discuss expectations for the G20 summit and how proposed US chip export restriction",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-13/g20-summit-faces-low-expectations-for-progress-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Emerging-Market Rally Has Room to Run, Wall Street Banks Say",
-          "summary": "Emerging-market bonds are on track to outperform their developed-market peers for a sixth straight year, and some of Wall Street’s biggest banks forecast double-digit returns from the local-currency segment in 2027.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/emerging-market-rally-has-room-to-run-wall-street-banks-say",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Serbia’s Security Council Meets as Blasts Cripple Defense Sector",
-          "summary": "Serbia’s National Security Council convened in Belgrade, a day after deadly blasts at an explosives maker triggered a humanitarian crisis and crippled the country’s defense industry during a difficult transition of power",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/serbia-s-security-council-meets-as-blasts-cripple-defense-sector",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Fermat Gains 10% as Bets on Catastrophe Bonds Defy Market Turmoil",
-          "summary": "The world’s largest hedge-fund manager in insurance-linked securities is up more than 10% this year, as the strategy proves resilient to the broader market turmoil triggered by anxiety over investments in artificial inte",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/fermat-gains-10-as-bets-on-catastrophe-bonds-defy-market-turmoil",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Will markets deliver a ‘Santa rally’ this Christmas?",
-          "summary": "Market Questions is the FT’s guide to the week ahead",
+          "title": "Stocks rise as traders hold out hope for ‘Santa rally’",
+          "summary": "Wall Street rebounds at start of last full trading week of 2026",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Exxon to approve LNG plants in $45bn push to become global gas ‘powerhouse’",
-          "summary": "Investments in Mozambique and Papua New Guinea to come as industry diversifies production away from Middle East",
+          "title": "North Sea oil is now in the hands of the B-team",
+          "summary": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/e44536f2-3a66-4dc3-8a68-210b30a03fdf?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Eight Ways The Global Economy Could Be Upended In 2027",
+          "summary": "Bloomberg Economics is forecasting a slowdown in global growth to 3.1% next year, from 3.3% this year. But its economists have identified eight risks that could upend that outlook in 2027. They include the bursting of th",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-14/eight-ways-the-global-economy-could-be-upended-in-2027-video",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Batista Family to Take JBS’s Top Seats Despite Investor Pushback",
+          "summary": "JBS NV’s shareholder meeting is set to cement the billionaire Batista family’s control of the world’s largest meatpacker, even as some institutional investors object to what they see as a weakening of governance protecti",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/batista-family-to-take-jbs-s-top-seats-despite-investor-pushback",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Russia Has Sarmat Missile System on Combat Duty, Putin Says",
-          "summary": "Russia’s nuclear-capable Sarmat intercontinental ballistic missile is now on “combat duty” after a successful test earlier in the year, according to Vladimir Putin, fulfilling a vow the Russian president made in May.",
+          "title": "LME Makes Third Intervention to Rein In Aluminum Squeeze",
+          "summary": "The London Metal Exchange will impose stricter controls to limit the short-term impact of a historic squeeze in the aluminum market, making a third intervention in a bid to maintain orderly trading.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says",
-          "time": "4h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+          "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
+          "summary": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Saudi Arabia Says Crude Production Retreated 12% Last Month",
+          "summary": "Saudi Arabia said its crude production retreated 12% last month from the wartime peak reached in October amid a resurgence in Iranian attacks on tankers in the Persian Gulf.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/saudis-tell-opec-that-crude-production-retreated-12-last-month",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Sugar Rises Most in Two Months After India Eases Import Rules",
+          "summary": "Raw sugar futures jumped on Monday after India loosened import regulations, signaling more demand from one of the world’s top consumers as it looks to offset an El Niño-disrupted harvest.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/sugar-rises-most-in-two-months-after-india-eases-import-rules",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
+          "summary": "Oracle Corp.’s earnings report this afternoon is expected to show strong revenue growth, yet that alone is unlikely to boost a stock that’s on pace for its worst annual performance in 25 years.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 13:59 UTC",
+      "updated": "Updated 15:01 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what"
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50890747"
         },
         {
           "idx": 2,
-          "title": "Ask HN: What Mac Mini (or MacBook Pro?) do I buy for local LLMs?",
+          "title": "Ask HN: What questions are you asking yourself?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50875584"
+          "url": "https://news.ycombinator.com/item?id=50890738"
         },
         {
           "idx": 3,
-          "title": "Captcha Solving APIaaS",
+          "title": "Ask HN: What is your AI coding setup now?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50875204"
+          "url": "https://news.ycombinator.com/item?id=50890166"
         },
         {
           "idx": 4,
-          "title": "Ask HN: Which are the best practical cryptography books to read?",
+          "title": "Ask HN: What piece of 20th century analog gear still outperforms digital repros?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874531"
+          "url": "https://news.ycombinator.com/item?id=50889903"
         },
         {
           "idx": 5,
-          "title": "I made a free app to play my PC from my phone (VmaX)",
+          "title": "Ask HN: Why is there no open, agent-native phone OS yet?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874404"
+          "url": "https://news.ycombinator.com/item?id=50889455"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "A grounding conversation on what AI is not changing | Jeff Patton",
-          "summary": "Listen now (77 mins) | Jeff Patton on ditching the user story template, “dancing bearware,” and the two things every great product team does",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what",
+          "title": "Ask HN: How do you deal with AI anxiety?",
+          "summary": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the in",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50890747",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: What Mac Mini (or MacBook Pro?) do I buy for local LLMs?",
-          "summary": "i keep seeing people talk about local llms as the future. if i have some extra budget now to spend, what's the best rec that's gonna be great for the next few years/>> Comments URL: https://news.ycombinator.com/item?id=5",
+          "title": "Ask HN: What questions are you asking yourself?",
+          "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on edge.org (https://edge.org/annual-question/what-questions-are-you-asking-yourself) ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50875584",
+          "url": "https://news.ycombinator.com/item?id=50890738",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: What is your AI coding setup now?",
+          "summary": "I've been using mostly plain Claude Code and Codex (both bubblewrapped on linux) but want to experiment with other harnesses / coding models. Would love to hear how you have your setup especially if you're using open mod",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50890166",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: What piece of 20th century analog gear still outperforms digital repros?",
+          "summary": "Where audio gear like tape delays, an Avalon 737 tube pre (my personal fav), optical lenses or other stuff of that ilk, what older analog gear still blows away or at least holds a candle to its digital counterparts? I've",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50889903",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Captcha Solving APIaaS",
-          "summary": "CAPTCHA Solving APIaaS What is a CAPTCHA solver? Well, for a quick response a CAPTCHA solver is basically a soFtware that automates CAPTCHA solving by actually mimicking the human user in clicking and solving the CAPTCHA",
+          "title": "Ask HN: Why is there no open, agent-native phone OS yet?",
+          "summary": "On my laptop, my agents can do almost anything. Even for the simplest things, like changing the background or managing windows, I use agents. However, on my phone (I use Android and iOS, and both are extremely bad right ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50875204",
+          "url": "https://news.ycombinator.com/item?id=50889455",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Getting users from ChatGPT but almost none from Google. Why?",
+          "summary": "I recently launched a job platform for software developers (https://jobs.codemind.site). More than 50 new users have come from ChatGPT every day. But almost none from Google. I'm also struggling to make partnership with ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50889263",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Which are the best practical cryptography books to read?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=50874531 Points: 2 # Comments: 1",
+          "title": "Ask HN: What are you doing for home NAS?",
+          "summary": "I looked at the options available recently and was vaguely horrified at the prices. I'm looking for some guidance on how people are doing local, at-home, and over the network backups and file server solutions. I'm consid",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874531",
+          "url": "https://news.ycombinator.com/item?id=50889076",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Could AI models hide notes for their next generation in public text?",
+          "summary": "More and more of what we read online is written by AI. New models are trained on what is online. So today's models write part of the training data for tomorrow's models. My guess, which I can't prove: models could leave ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50889031",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: What are you pessimistic about?",
+          "summary": "If you felt you needed to hold back in https://news.ycombinator.com/item?id=50872798 now is your time to fire away. Comments URL: https://news.ycombinator.com/item?id=50888795 Points: 6 # Comments: 14",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50888795",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: What are you teaching your kids to stay competitive in AI era?",
+          "summary": "I am worried about the future in post-AI world. Before, you could have earned a living for your expertise, now, especially in IT field, your expertise can be replicated for 90-95% by using AI (e.g. I don't need to unders",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50888605",
           "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "I made a free app to play my PC from my phone (VmaX)",
-          "summary": "I built VmaX to control and play my Windows PC from an Android phone, another PC or Linux. It connects directly when it can and uses a relay when it can't. No account needed. Download and source: https://github.com/VibeX",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874404",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: How to measure what a token-saving tool saves?",
-          "summary": "i've been working on what the title says. i think what llm optimization repos are missing is a way for users to track what they're actually saving, so they can check that the tool is doing anything, instead of every now ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874373",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: How are you doing UI/UX with AI/LLMs?",
-          "summary": "Put it simply, how are you doing UI/UX in this era (especially with LLMs)? There is a whole load of new frameworks now that I'm lost in this sea of slop and can't decide on something to even give a try And how do you pre",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50874241",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Why are mathematicians not tackling harder problems?",
-          "summary": "My approach with LLMs removing my need to be a programmer is to pick much harder problems that I used to have no business tackling, because I'm not good at math, physics or low level high performance programming. It's al",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50873945",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "SaaS Products and SEO",
-          "summary": "I have seen many posts in x, reddit and other blogs and social media where founders regretted not having invested or spent enough time on SEO during and post launch and gained users after their time with SEO. What exactl",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50873226",
-          "time": "8h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: What do you feel when token reach limit?",
-          "summary": "When the token reach limit, I'm starting feeling cannot productive, confuse what to do, leaving the code stuff works, and start other activities, like playing games, laying down and scrolling on internet, watching movies",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50873174",
-          "time": "8h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-13T13:59:40.775Z"
+  "generatedAt": "2026-12-14T15:01:45.351Z"
 }
