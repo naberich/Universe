@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Ask HN: How can one help improve open models?",
+          "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
           "src": "Hacker News Front",
-          "url": "https://news.ycombinator.com/item?id=50960937"
+          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/"
         },
         {
           "idx": 2,
-          "title": "Cybersecurity leaders are not alright",
-          "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/"
+          "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+          "src": "Hacker News Front",
+          "url": "https://m.slashdot.org/story/459730"
         },
         {
           "idx": 3,
-          "title": "Expanding our safeguards on AI research",
-          "src": "Hacker News Front",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "src": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
         },
         {
           "idx": 4,
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "src": "Hacker News Front",
-          "url": "https://weirdware.io/aurora/cyberpunk-performance.html"
+          "title": "The year AI got better, and the backlash got worse",
+          "src": "The Verge",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
         },
         {
           "idx": 5,
-          "title": "Muse Video 2",
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
           "src": "Hacker News Front",
-          "url": "https://dev.meta.ai/models/muse-video"
+          "url": "https://twitter.com/mark_k/status/2134189805395120497"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "Ask HN: How can one help improve open models?",
-          "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 115 # Comments: 35",
+          "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+          "summary": "Article URL: https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/ Comments URL: https://news.ycombinator.com/item?id=50966333 Points: 9 # Comments: 1",
           "source": "Hacker News Front",
-          "url": "https://news.ycombinator.com/item?id=50960937",
+          "url": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "1Password to Ditch Corporate Linux Devices After Fake Job Led to Breach",
+          "summary": "Article URL: https://m.slashdot.org/story/459730 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 21 # Comments: 8",
+          "source": "Hacker News Front",
+          "url": "https://m.slashdot.org/story/459730",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The Verge’s 2026 holiday gift guide for kids",
+          "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that wil",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The year AI got better, and the backlash got worse",
+          "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to age",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+          "summary": "Article URL: https://twitter.com/mark_k/status/2134189805395120497 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 358 # Comments: 121",
+          "source": "Hacker News Front",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Cybersecurity leaders are not alright",
-          "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-          "time": "3h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Expanding our safeguards on AI research",
-          "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 268 # Comments: 228",
-          "source": "Hacker News Front",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
-          "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 126 # Comments: 75",
-          "source": "Hacker News Front",
-          "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Muse Video 2",
-          "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 81 # Comments: 62",
-          "source": "Hacker News Front",
-          "url": "https://dev.meta.ai/models/muse-video",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "What Colossal didn’t say about its dire wolves",
-          "summary": "The dire wolf story is coming apart.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-          "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of",
+          "title": "Of course AI can’t make GTA VI",
+          "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge techn",
           "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-          "time": "6h ago",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-          "time": "6h ago",
+          "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+          "summary": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Three bugs in Anthropic's verified Rattle parser",
-          "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 391 # Comments: 91",
+          "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+          "summary": "Article URL: https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety Comments URL: https://news.ycombinator.com/item?id=50964854 Points: 113 # Comments: 99",
           "source": "Hacker News Front",
-          "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-          "time": "6h ago",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
-          "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 26 # Comments: 3",
+          "title": "The Wastefulness of Tech",
+          "summary": "Article URL: https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/ Comments URL: https://news.ycombinator.com/item?id=50964784 Points: 231 # Comments: 157",
           "source": "Hacker News Front",
-          "url": "https://arxiv.org/abs/2612.14168",
-          "time": "6h ago",
+          "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Our favorite Installer things of 2026",
+          "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.) This we",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+          "time": "3h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,7 +194,7 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
@@ -278,7 +278,7 @@
           "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "time": "18h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -287,7 +287,7 @@
           "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/how-we-built-intelligent-ui",
-          "time": "21h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -296,7 +296,7 @@
           "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "time": "21h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
+          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 5,
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
+          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss"
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,91 +451,91 @@
       },
       "news": [
         {
-          "title": "‘Shielding families from collapse’: Yemeni women take on low-paid jobs",
-          "summary": "As wartime prices rise and the economy severely contracts, women are increasingly burdened.",
+          "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+          "summary": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/19/shielding-families-from-collapse-yemeni-women-take-on-low-paid-jobs?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Hegseth casts himself apart from ‘boring’ conservatives",
-          "summary": "US Defense Secretary Pete Hegseth delivered a campaign-style speech at Turning Point USA’s AmericaFest.",
+          "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+          "summary": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Rubio clears way to deport Somali refugees without permanent residence",
-          "summary": "US State Department deems Somali refugees who lack green cards a potential threat to national security.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "US judge bars use of Guantanamo to hold immigrants awaiting deportation",
-          "summary": "Federal law does not permit Homeland Security to use overseas sites as immigration detention centres, judge rules.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/us-judge-bars-use-of-guantanamo-to-hold-immigrants-awaiting-deportation?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-          "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Hezbollah supporters launch fireworks toward govt headquarters",
-          "summary": "Hezbollah supporters launch fireworks toward govt headquarters",
+          "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+          "summary": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/hezbollah-supporters-launch-fireworks-toward-govt-headquarters?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
-          "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+          "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+          "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
+          "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "UN to appoint caretaker leader after failing to pick new secretary-general",
-          "summary": "Diplomats say Catherine Pollard has been put forward as interim UN chief as Antonio Guterres's term ends on December 31.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss",
+          "title": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up",
+          "summary": "Vice-president and secretary of state lay groundwork for a potential run while holding key positions in the unpopular administration",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Bolivian teachers clash with police at rally against education reforms",
-          "summary": "Rural and urban teachers faced tear gas as they protested against reforms to decentralise education in Bolivia.",
+          "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+          "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bolivian-teachers-clash-with-police-at-rally-against-education-reforms?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
           "time": "2h ago",
           "tags": [],
           "market": null
@@ -549,38 +549,38 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "微视频｜“新”在中国",
-          "src": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm"
-        },
-        {
-          "idx": 2,
           "title": "疫情防控措施优化 各地复商复市进行时",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207168.htm"
         },
         {
-          "idx": 3,
+          "idx": 2,
           "title": "国家卫健委发布新冠病毒疫苗第二剂次加强免疫接种实施方案",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207117.htm"
         },
         {
-          "idx": 4,
+          "idx": 3,
           "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础病加重，何时需要去就医……【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207057.htm"
         },
         {
-          "idx": 5,
+          "idx": 4,
           "title": "老年人现在打疫苗晚不晚？受基础病影响的能不能打？独居老人是否有必要接种？【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207047.htm"
+        },
+        {
+          "idx": 5,
+          "title": "为什么不再公布无症状感染者相关信息？中疾控专家解读",
+          "src": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207083.htm"
         }
       ],
       "aiBrief": {
@@ -627,15 +627,6 @@
         ]
       },
       "news": [
-        {
-          "title": "微视频｜“新”在中国",
-          "summary": "新时代的中国，日新月异。",
-          "source": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
-          "time": "recent",
-          "tags": [],
-          "market": null
-        },
         {
           "title": "疫情防控措施优化 各地复商复市进行时",
           "summary": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。",
@@ -716,6 +707,15 @@
           "time": "recent",
           "tags": [],
           "market": null
+        },
+        {
+          "title": "微视频｜“新”在中国",
+          "summary": "新时代的中国，日新月异。",
+          "source": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
+          "time": "recent",
+          "tags": [],
+          "market": null
         }
       ]
     },
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b"
+          "title": "How Struggling Cities Become Investable Again",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video"
         },
         {
           "idx": 2,
-          "title": "Car finance fiasco gives banks an unwanted Christmas gift",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1"
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics"
         },
         {
           "idx": 3,
-          "title": "Anthropic analysts take many paths to non-enlightenment",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1"
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
         },
         {
           "idx": 4,
-          "title": "The FT stock picking game reaches a thrilling conclusion",
+          "title": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
           "src": "FT Markets",
-          "url": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1"
+          "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+          "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video"
         }
       ],
       "aiBrief": {
@@ -806,83 +806,29 @@
       },
       "news": [
         {
-          "title": "Tidings from ‘A Christmas Carol’ for the IPO market",
-          "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Car finance fiasco gives banks an unwanted Christmas gift",
-          "summary": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Anthropic analysts take many paths to non-enlightenment",
-          "summary": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "The FT stock picking game reaches a thrilling conclusion",
-          "summary": "It was like the hare and the tortoise — if the hare won",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
-          "summary": "First Brands Group’s Chapter 7 trustee has objected to the $165 million in fees and expenses law firm Weil, Gotshal & Manges is seeking for its work in the bankruptcy of the defunct auto-parts supplier.",
+          "title": "How Struggling Cities Become Investable Again",
+          "summary": "Tulsa, Oklahoma lost much of the economic base that once made it the “oil capital of the world,” but years of coordinated investment have helped the city build new momentum. The George Kaiser Family Foundation, local gov",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
-          "time": "2h ago",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/how-struggling-cities-become-investable-again-video",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
-          "summary": "VietJet Aviation JSC is set to take delivery of 14 new aircraft over the next two weeks as it seeks to put a long-running leasing dispute that has overshadowed its ambitious expansion plans behind it.",
+          "title": "Crypto Stocks Cap Brutal Year of Hacks, AI Fears and Politics",
+          "summary": "In early December, crypto stocks sank to the lowest level in years, Bitcoin gave up all of the gains it experienced after the 2024 election and Bitwise Asset Management Chief Investment Officer Matt Hougan’s phone wouldn",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-          "time": "3h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
-          "summary": "Blackstone Mortgage Trust Inc. is foreclosing on a $244 million loan on a redevelopment project near Manhattan’s Hudson Yards where an ownership group including an affiliate of Pacific Investment Management Co. has inves",
+          "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+          "summary": "Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields, a move its leaders say will boost revenue and help fund pipelines to bypass the Strait of Hormuz. It could also raise tensi",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Wall Street Week | Making Cities Investable, Milk Tea Goes Global, AI’s Year in Review",
-          "summary": "This week, after the G20 Summit, questions about America’s reliability are getting harder to ignore. And, Tulsa’s economic comeback shows why rebuilding struggling cities takes more than capital alone. Plus, what does Am",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-19/wall-street-week-investable-cities-ai-year-in-review-video",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-          "summary": "Diagonal Therapeutics Inc. filed for a US initial public offering, positioning the drug developer to potentially be among the first listings slated for the new year.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-          "time": "5h ago",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
@@ -891,7 +837,61 @@
           "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
           "source": "FT Markets",
           "url": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-          "time": "6h ago",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "‘Avengers’ and ‘Dune’ Eye Box Office Records",
+          "summary": "Bloomberg’s Chris Palmeri joins Bloomberg This Weekend to discuss how the simultaneous releases of Avengers: Doomsday and Dune: Part Three could deliver a record box office weekend and help annual ticket sales surpass $1",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/-avengers-and-dune-eye-box-office-records-video",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Anglo Ordered to Shut Chile Mine For 10 Days After New Spill",
+          "summary": "Anglo American Plc’s Los Bronces copper mine in Chile was ordered to shut down for 10 days following a string of spills that have contaminated drinking water in the capital Santiago.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "AI Breather or Bust? A $4.5 Trillion Debate Looms Over Market",
+          "summary": "Wall Street will remember 2026 as the year the artificial intelligence trade cracked — at least temporarily.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-19/ai-breather-or-bust-a-4-5-trillion-debate-looms-over-market",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Burnham Faces Questions Over Sweeping UK Reforms",
+          "summary": "Bloomberg Daybreak Europe Anchor Caroline Hepker joins Bloomberg This Weekend to discuss UK Prime Minister Andy Burnham’s sweeping reform agenda, including plans to abolish the House of Lords, expand social housing and d",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/burnham-faces-questions-over-sweeping-uk-reforms-video",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Luigi Mangione Sentenced to 35 Years in Prison",
+          "summary": "Bloomberg News Senior Reporter Miles Miller joins Bloomberg This Weekend to discuss Luigi Mangione’s federal prison sentence of more than 35 years, emotional testimony from UnitedHealthcare CEO Brian Thompson’s family an",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/luigi-mangione-sentenced-to-35-years-in-prison-video",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Can Trump Sustain His Embrace of Xi?",
+          "summary": "The G20 meetings in Miami offered a fresh look at the strains running through America’s relationships with traditional allies. Former Canadian Foreign Minister Chrystia Freeland and Centerview Partners Senior Counselor R",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-19/can-trump-sustain-his-embrace-of-xi-video",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 05:50 UTC",
+      "updated": "Updated 16:16 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Ask HN: How can one help improve open models?",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960937"
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, dr",
+          "src": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated"
         },
         {
           "idx": 2,
-          "title": "Ask HN: What do you do with your time now?",
+          "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960923"
+          "url": "https://news.ycombinator.com/item?id=50966033"
         },
         {
           "idx": 3,
-          "title": "Costs of Security Verification",
+          "title": "Ask HN: Will OAuth ever get added to HN?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960198"
+          "url": "https://news.ycombinator.com/item?id=50965752"
         },
         {
           "idx": 4,
-          "title": "Is it nice to live in the Balkans?",
+          "title": "Ask HN: What is your question? Why?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50959676"
+          "url": "https://news.ycombinator.com/item?id=50965661"
         },
         {
           "idx": 5,
-          "title": "Modern Problems Require Modern Solutions",
+          "title": "Octorun: Run in AI agents in cloud on your hardware",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50959200"
+          "url": "https://news.ycombinator.com/item?id=50963686"
         }
       ],
       "aiBrief": {
@@ -983,91 +983,91 @@
       },
       "news": [
         {
-          "title": "Ask HN: How can one help improve open models?",
-          "summary": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 105 # Comments: 31",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960937",
-          "time": "2h ago",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, dr",
+          "summary": "Community Wisdom 310",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: What do you do with your time now?",
-          "summary": "I think it's safe to say that most developers have a lot less time spent at the keyboard nowadays. What have you been doing with it? Comments URL: https://news.ycombinator.com/item?id=50960923 Points: 2 # Comments: 2",
+          "title": "Ask HN: Are LLMs \"street smart\", not just \"book smart\"?",
+          "summary": "I do have an \"AI-first\" approach (try AI first when I get a new kind of task). But I keep getting disappointed by even the most recent LLMs when it comes to certain tasks. It is hard to put into words, I am talking about",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960923",
-          "time": "2h ago",
+          "url": "https://news.ycombinator.com/item?id=50966033",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Costs of Security Verification",
-          "summary": "In the last few months, I've noticed that many (if not all) of the sites I frequent have begun requiring a \"security verification\" step when I click on them. My measurements of process latencies have run from ~5 seconds ",
+          "title": "Ask HN: Will OAuth ever get added to HN?",
+          "summary": "A few months ago, I could have sworn I saw some messaging about OAuth coming to HN to allow for developers to offer login in their apps so they can securely upvote and comment etc via API Has there been any updates on th",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50960198",
-          "time": "4h ago",
+          "url": "https://news.ycombinator.com/item?id=50965752",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Is it nice to live in the Balkans?",
-          "summary": "I live in a well-functioning country in Northern Europe (exucse my English if its bad, I learned it 6 years ago). But I have always felt like I belonged in the Balkan countries. It might sound for at least Europeans like",
+          "title": "Ask HN: What is your question? Why?",
+          "summary": "I’m trying to do a Brockman/edge.org (https://www.edge.org/annual-questions) style annual question series on HN. Link to the question on [edge.org](https://www.edge.org/annual-question/what-is-your-question-why) Intro: I",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50959676",
+          "url": "https://news.ycombinator.com/item?id=50965661",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Octorun: Run in AI agents in cloud on your hardware",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=50963686 Points: 2 # Comments: 0",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50963686",
           "time": "5h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Modern Problems Require Modern Solutions",
-          "summary": "Sick of losing precious minutes of your day just because you’ve forgotten your password? Feel like reset emails take longer and longer to reach the inbox? Tired of reading “cannot use same password” even though you’re ad",
+          "title": "In a future where content could be \"perfectly\" AI generated, how would we cope?",
+          "summary": "We are not quite there yet. But AI is coming for everything digital. For some stuff, in a sense it matter s little. Code written by AI can still be judged on its fitness for purpose. But how would we cope if every image,",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50959200",
+          "url": "https://news.ycombinator.com/item?id=50963622",
+          "time": "5h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: ChatGPT vs. Claude – which has a better way of presenting usage limits?",
+          "summary": "I give another try on codex after pause for half a year and hit credits limit. The ChatGPT's way of presenting usage is really confusing to me. Here is how ChatGPT dashboard look like 5-hour limit #################--- 83",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=50963547",
           "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: When will AI be able to do my taxes?",
-          "summary": "I just want AI to do my (U.S.) taxes. I buy turbo tax each year but my situation doesn’t change much so it’s mostly busy work copying from PDFs to TurboTax fields. Is anyone planning to use AI for their taxes in 2027? If",
+          "title": "Ask HN: Position of AI use disclosure text",
+          "summary": "Hello! (This post was made without AI.) Isn't common sense to disclose the use of AI at the start of a post, not at the end?! Comments URL: https://news.ycombinator.com/item?id=50963535 Points: 1 # Comments: 0",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50958981",
+          "url": "https://news.ycombinator.com/item?id=50963535",
           "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Do frontier labs make their AI more stupid before relaeses? If yes how?",
-          "summary": "I am a masters student in Data Science currently working on my thesis. I use LLMs during the whole process. Meaning I plan experiments to evaluate my methods and also let the AI write analysis tools in order to analyze i",
+          "title": "Ask HN: LLM are quite good at producing short technical \"war stories\" fiction",
+          "summary": "LLMs are super competent coder and can do some prose, that fact combined make them good warstories teller. I was fascinated by stories such as the Randar/Nocom exploit in warcraft, the adventure of the ACE Tasbot commnun",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50958895",
-          "time": "6h ago",
+          "url": "https://news.ycombinator.com/item?id=50962878",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Is someone monitoring if models start performing inception?",
-          "summary": "Inception as in from the movie: subtly implanting changes in opinion or ideas. When discussing ideas, plans, conducting research with AI, etc., we (at least I and people I work with) also learn and update our priors. It ",
+          "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+          "summary": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50958836",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Youtubers using AI to generate videos",
-          "summary": "Has anyone else noticed that big-name YouTube creators are taking an avatar of themselves and cloning their voice, then feeding AI a script and a few prompts to generate a whole video and drop it on their channel like th",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50958206",
-          "time": "7h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Claude Code is killing the Clean Code star",
-          "summary": "I have not seen anyone here say they are still reading books on clean code, code quality, software engineering principles or talk about their favorite architectural patterns that they use to build robust high quality sof",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=50957745",
+          "url": "https://news.ycombinator.com/item?id=50962809",
           "time": "8h ago",
           "tags": [],
           "market": null
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-19T05:50:26.126Z"
+  "generatedAt": "2026-12-19T16:16:11.649Z"
 }
