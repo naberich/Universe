@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 18:30 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
+          "title": "Happy Birthday, London Underground",
           "src": "Hacker News Front",
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit"
+          "url": "https://plus.maths.org/happy-birthday-london-underground"
         },
         {
           "idx": 2,
-          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-          "src": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale"
+          "title": "A simple trick to fix the data center debate",
+          "src": "Hacker News Front",
+          "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/"
         },
         {
           "idx": 3,
-          "title": "Creepy AI in a Doctor's Visit",
+          "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
           "src": "Hacker News Front",
-          "url": "https://news.ycombinator.com/item?id=51010164"
+          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
         },
         {
           "idx": 4,
-          "title": "Claude Opus 5.6 requires data retention by default",
+          "title": "JP Morgan AI Tracker report [pdf]",
           "src": "Hacker News Front",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf"
         },
         {
           "idx": 5,
-          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-          "src": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/"
+          "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+          "src": "Hacker News Front",
+          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
         }
       ],
       "aiBrief": {
@@ -96,94 +96,94 @@
       },
       "news": [
         {
-          "title": "Rattle, Anthropic's new language: 70% from open source, under 6% net-new code?",
-          "summary": "Article URL: https://www.garygitton.com/notes/rattle-lineage-audit Comments URL: https://news.ycombinator.com/item?id=51010508 Points: 34 # Comments: 6",
+          "title": "Happy Birthday, London Underground",
+          "summary": "Article URL: https://plus.maths.org/happy-birthday-london-underground Comments URL: https://news.ycombinator.com/item?id=51019090 Points: 6 # Comments: 0",
           "source": "Hacker News Front",
-          "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+          "url": "https://plus.maths.org/happy-birthday-london-underground",
           "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-          "summary": "Big Walk, a game in which you walk a lot and talk little. | Image: Panic Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
+          "title": "A simple trick to fix the data center debate",
+          "summary": "Article URL: https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/ Comments URL: https://news.ycombinator.com/item?id=51019021 Points: 5 # Comments: 0",
+          "source": "Hacker News Front",
+          "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
           "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Creepy AI in a Doctor's Visit",
-          "summary": "Yesterday I took my wife to a doctor's appointment. While we were waiting, on one of those screens they have for information, I read a text saying that they process the conversation with your doctor with an AI assistant.",
+          "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+          "summary": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03 Comments URL: https://news.ycombinator.com/item?id=51018766 Points: 46 # Comments: 8",
           "source": "Hacker News Front",
-          "url": "https://news.ycombinator.com/item?id=51010164",
-          "time": "just now",
+          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+          "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Claude Opus 5.6 requires data retention by default",
-          "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 253 # Comments: 132",
+          "title": "JP Morgan AI Tracker report [pdf]",
+          "summary": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf Comments URL: https://news.ycombinator.com/item?id=51018567 Points: 10 # Comments: 1",
           "source": "Hacker News Front",
-          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-          "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-          "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-          "time": "1h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "W3C Security incident of 19–20 December 2026",
-          "summary": "Article URL: https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/ Comments URL: https://news.ycombinator.com/item?id=51009012 Points: 38 # Comments: 7",
+          "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+          "summary": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 35 # Comments: 6",
           "source": "Hacker News Front",
-          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+          "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 90 # Comments: 1",
+          "source": "Hacker News Front",
+          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Amazon is now knocking more than 80 percent off select streaming services",
-          "summary": "You can watch the latest season of Interview With a Vampire on AMC Plus. | Image: AMC Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digi",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
+          "title": "WLBR is born: help us fund GIMP",
+          "summary": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 62 # Comments: 32",
+          "source": "Hacker News Front",
+          "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Mistral Discovery: Frontier AI in the hands of scientists",
-          "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 538 # Comments: 108",
+          "title": "The Aurora Beta is here",
+          "summary": "Article URL: https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51018318 Points: 12 # Comments: 2",
           "source": "Hacker News Front",
-          "url": "https://mistral.ai/news/mistral-discovery/",
+          "url": "https://aurorasilicon.org/blog/aurora-beta/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
+        },
+        {
+          "title": "Can decoding dog DNA explain how genes influence personality?",
+          "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 18 # Comments: 7",
+          "source": "Hacker News Front",
+          "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
+          "source": "少数派",
+          "url": "https://sspai.com/post/120623",
+          "time": "3h ago",
+          "tags": [],
+          "market": "中国"
         }
       ]
     },
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 18:30 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates"
+        },
+        {
+          "idx": 2,
           "title": "Bringing real-time security oversight to AI agents",
           "src": "Google DeepMind",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         },
         {
-          "idx": 2,
+          "idx": 3,
+          "title": "An update on OpenAI’s approach to safety cases",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
+          "idx": 4,
           "title": "Opening an OpenAI Office in Canada",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada"
         },
         {
-          "idx": 3,
+          "idx": 5,
           "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
           "src": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-        },
-        {
-          "idx": 4,
-          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-          "src": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
-        },
-        {
-          "idx": 5,
-          "title": "Introducing OpenAI Voyager",
-          "src": "OpenAI Blog",
-          "url": "https://openai.com/index/voyager"
         }
       ],
       "aiBrief": {
@@ -274,11 +274,29 @@
       },
       "news": [
         {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "time": "11h ago",
+          "tags": [],
+          "market": null
+        },
+        {
           "title": "Bringing real-time security oversight to AI agents",
           "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
           "source": "Google DeepMind",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "4h ago",
+          "time": "16h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "An update on OpenAI’s approach to safety cases",
+          "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/openai-safety-cases-update",
+          "time": "18h ago",
           "tags": [],
           "market": null
         },
@@ -287,7 +305,7 @@
           "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-          "time": "18h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -323,7 +341,7 @@
           "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/gpt-ada-physics",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -332,7 +350,7 @@
           "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/next-generation-game-development",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -341,25 +359,7 @@
           "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-          "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/human-oversight-of-ai-research",
-          "time": "4d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         }
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 18:30 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Chip stocks fall on US export curbs",
-          "src": "FT World",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+          "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-          "src": "FT World",
-          "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1"
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 3,
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss"
+          "title": "Why ancient Greece and Rome still matter to the European far right",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "The good, the bad and the ugly in 2026",
-          "src": "FT World",
-          "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1"
+          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
         },
         {
           "idx": 5,
-          "title": "A year of economic progress and pitfalls",
-          "src": "FT World",
-          "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1"
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,91 +451,91 @@
       },
       "news": [
         {
-          "title": "Chip stocks fall on US export curbs",
-          "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Democrats vow to block Trump administration’s cut-price sale of Red Cross HQ",
-          "summary": "Incoming congressional representatives pledge to fight ‘self-dealing’ sale to the president’s library",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/08d6c2f7-a5a5-47fa-bd1a-ffc2865f2af8?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
-          "summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "The good, the bad and the ugly in 2026",
-          "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "A year of economic progress and pitfalls",
-          "summary": "2026 holds lessons for policymakers on the importance of timing and resolve",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Six members of Maradona's medical team guilty of contributing to his death",
-          "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "‘I’m a Nazi’: Israeli students call Palestinian prisoners ‘animals’",
-          "summary": "Students shout down a teacher who argued Palestinian detainees have basic rights and should be protected from abuse.",
+          "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+          "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/im-a-nazi-israeli-students-call-palestinian-prisoners-animals?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine",
-          "summary": "India's Abhishek Sharma top-scores with 48 after opening stand of 57 with Vaibhav Sooryavanshi, Axar Patel takes 4-26.",
+          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Why ancient Greece and Rome still matter to the European far right",
+          "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/22/india-beat-sri-lanka-by-5-wickets-as-axar-abhishek-and-sooryavanshi-shine?traffic_source=rss",
+          "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+          "summary": "This is a breaking news story.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+          "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Burnham pledges ‘culture change’ campaign after rape case shocks Britain",
-          "summary": "Sexual abuse of Joanne Young has drawn parallels with France’s Gisèle Pelicot",
+          "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
+          "summary": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
           "source": "FT World",
-          "url": "https://www.ft.com/content/1824a69a-2830-424c-9299-ce818cebeee2?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Israeli attacks kill five Palestinians across Gaza",
-          "summary": "Israeli fire and air strikes have killed five Palestinians, including two women, and wounded 18 others in Gaza.",
+          "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+          "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/israeli-attacks-kill-five-palestinians-across-gaza?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
+          "summary": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
+          "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
+          "summary": "Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
           "time": "1h ago",
           "tags": [],
           "market": null
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 18:31 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 18:31 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Chip stocks fall on US export curbs",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1"
+          "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027"
         },
         {
           "idx": 2,
-          "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
+          "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal"
         },
         {
           "idx": 3,
-          "title": "Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule",
+          "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
         },
         {
           "idx": 4,
-          "title": "It’s Hard to See Where Congress Is Going With AI Policy",
+          "title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1"
         },
         {
           "idx": 5,
-          "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
+          "title": "Louis Vuitton Faces Sales Drop in China",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Chip stocks fall on US export curbs",
-          "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+          "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
+          "summary": "Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
+          "summary": "The defensive tilt that made Switzerland’s stock market a winner in 2026 has also left it historically expensive, raising doubts about whether being a haven from the volatile AI trade is enough to sustain gains.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
+          "summary": "Afghanistan said Pakistan conducted an airstrike on its eastern border region on Wednesday, killing 12 civilians and injuring many more, the second such strike in weeks.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
+          "summary": "A former governor of the National Bank of Serbia is set to lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Louis Vuitton Faces Sales Drop in China",
+          "summary": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a r",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "How Younger Wealth Is Reshaping Private Jet Travel",
+          "summary": "A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now u",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "The stock market winners and losers of 2026",
+          "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Rip Van CEO Todd Tillemans Bets on Low-Sugar, High-Fiber Sweets",
-          "summary": "Todd Tillemans, CEO of Rip Van and Former President of Hershey US, discusses the brand’s strategy for offering indulgent snacks with nutritional benefits, including low-sugar, high-fiber waffles, wafers and cookies. He s",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-22/rip-van-ceo-todd-tillemans-bets-on-low-sugar-sweets-video",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Mexico to Monitor Viva, Volaris on Americas’ Lowest-Fare Rule",
-          "summary": "Mexico’s antitrust regulator will tap an independent auditor to ensure airlines Volaris and Viva Aerobus comply with merger conditions, including a requirement to maintain the lowest average fare per seat in the continen",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/mexico-to-monitor-viva-volaris-on-americas-lowest-fare-rule",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "It’s Hard to See Where Congress Is Going With AI Policy",
-          "summary": "Like bringing a chainsaw to a surgery.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Nvidia’s Credit Rating Cut by S&P on Senior Management ‘Failure’",
-          "summary": "S&P Global Ratings cut Nvidia Corp’s credit rating by one notch on Tuesday, the latest fallout from a series of scandals tied to Chief Executive Officer Jensen Huang’s infidelity and the company’s alleged failure to prev",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/nvidia-s-credit-rating-cut-by-s-p-on-senior-management-failure",
+          "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Goldman Traders See Pension Funds, CTAs Supporting S&P Rebound",
-          "summary": "Goldman Sachs Group Inc.’s trading desk says pension funds, systematic strategies and hedge funds are emerging as buyers of US stocks, supporting a market recovery that’s losing momentum.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/goldman-traders-see-pension-funds-ctas-supporting-s-p-rebound",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Trans-Caledon Says Creditors Appoint Nedbank to Advise on Switch",
-          "summary": "Creditors of the Trans-Caledon Tunnel Authority, a state water company, have appointed Nedbank Group Ltd. to advise them as the firm is being wrapped into the South Africa National Water Resources Infrastructure Agency, ",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/trans-caledon-says-creditors-appoint-nedbank-to-advise-on-switch",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Euro set for biggest yearly drop in more than a decade",
-          "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
+          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+          "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Capex is set to slow. That is a potential warning sign for earnings",
+          "summary": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Chinese investors pile back into US stocks",
+          "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
           "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Shareholders have a chance to prevent the next Nvidia-style scandal",
-          "summary": "Real investor oversight rather than mere stern words is needed to shake Corporate America’s traditional reverence for all-powerful CEOs",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/b928b896-15cd-481e-b0c7-b13ecb2e5e30?syn-25a6b1a6=1",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "European bank stocks set for worst year since 2022",
-          "summary": "Concerns over rising public debt and AI cyber risk weigh on sector",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/7151c063-5106-466a-b450-fb6e15bdf00f?syn-25a6b1a6=1",
-          "time": "7h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 18:31 UTC",
+      "updated": "Updated 06:46 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Winter Break: December 22nd to January 4th",
-          "src": "Stratechery",
-          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
+          "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018893"
         },
         {
           "idx": 2,
-          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new"
+          "title": "Ask HN: Tracker Website for Math Hypotheses / Conjectures Proven over a Range?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018734"
         },
         {
           "idx": 3,
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review"
+          "title": "Ask HN: Why don't we accelerate AI faster?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018530"
         },
         {
           "idx": 4,
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas"
+          "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51017538"
         },
         {
           "idx": 5,
-          "title": "The 2026 Stratechery Year in Review",
-          "src": "Stratechery",
-          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/"
+          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51017485"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "Winter Break: December 22nd to January 4th",
-          "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. G",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
-          "time": "3h ago",
+          "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+          "summary": "I worked a lot on A/B tests for websites at my last job, where you mostly just split the visitors into two groups and compare them. I'm trying to understand how people do this in physical stores, because you can't really",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018893",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-          "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "title": "Ask HN: Tracker Website for Math Hypotheses / Conjectures Proven over a Range?",
+          "summary": "Only know so much math but given new AI-assisted math proofs I've seen there seem to be conjectures and hypotheses (?) proven to hold within a range of numbers (say zero to 1 trillion). It doesn't prove the pattern will ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018734",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Why don't we accelerate AI faster?",
+          "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51018530",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
+          "summary": "What should a tech lead be doing differently today from 2 years ago? Comments URL: https://news.ycombinator.com/item?id=51017538 Points: 9 # Comments: 4",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51017538",
           "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "time": "21h ago",
+          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51017485",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "time": "21h ago",
+          "title": "How long until CS professors start quitting?",
+          "summary": "I've got to imagine some of them are feeling futility? Or are they just refocusing their efforts to AI? I can't imagine teaching CS101 gives much satisfaction any longer, but how about it? Comments URL: https://news.ycom",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51017363",
+          "time": "4h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "The 2026 Stratechery Year in Review",
-          "summary": "The most popular and most important posts on Stratechery in 2026.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-          "time": "1d ago",
+          "title": "Ask HN: Are SKILL.md files still worth it?",
+          "summary": "Six months ago I was writing SKILL.md files for everything: release checklists, code review norms etc etc. Lately I've noticed I barely maintain them, and half the time the agent either ignores half the file or does fine",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51016505",
+          "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, dr",
-          "summary": "Community Wisdom 310",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-          "time": "3d ago",
+          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+          "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "2026.51: Widgets and Workbenches",
-          "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/widgets-and-workbenches/",
-          "time": "4d ago",
+          "title": "Tell HN: Claude ends support for DSA and DH on January 4",
+          "summary": "Just got this email from Anthropic about an hour ago: From January 4, 2027, Claude will no longer support DSA signatures or finite field Diffie-Hellman (DH) key exchange in chats, cloud sessions, Cowork, and SSH connecti",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51016198",
+          "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Top 10 UX Articles of 2026",
-          "summary": "These 10 user-experience articles published in 2026 were the most popular at launch.",
-          "source": "Nielsen Norman",
-          "url": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "time": "4d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-          "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-          "time": "4d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-          "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-          "time": "5d ago",
+          "title": "Ask HN: Where do you run your self-hosted inference servers (DGX Station etc.)?",
+          "summary": "My startup is considering buying a single NVidia GB300 server (a DGX Station or similar). We all work remote and so the options right now are for someone to run this in their home or pay to colo it (which is especially a",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51016029",
+          "time": "6h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-22T18:31:12.278Z"
+  "generatedAt": "2026-12-23T06:46:14.808Z"
 }
