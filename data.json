@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Happy Birthday, London Underground",
-          "src": "Hacker News Front",
-          "url": "https://plus.maths.org/happy-birthday-london-underground"
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
         },
         {
           "idx": 2,
-          "title": "A simple trick to fix the data center debate",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
           "src": "Hacker News Front",
-          "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/"
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/"
         },
         {
           "idx": 3,
-          "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
+          "title": "Inference Engineering for Decision Models",
           "src": "Hacker News Front",
-          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03"
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/"
         },
         {
           "idx": 4,
-          "title": "JP Morgan AI Tracker report [pdf]",
+          "title": "Shellvetica",
           "src": "Hacker News Front",
-          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf"
+          "url": "https://eieio.games/shellvetica/"
         },
         {
           "idx": 5,
-          "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-          "src": "Hacker News Front",
-          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "src": "The Verge",
+          "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
         }
       ],
       "aiBrief": {
@@ -96,94 +96,94 @@
       },
       "news": [
         {
-          "title": "Happy Birthday, London Underground",
-          "summary": "Article URL: https://plus.maths.org/happy-birthday-london-underground Comments URL: https://news.ycombinator.com/item?id=51019090 Points: 6 # Comments: 0",
-          "source": "Hacker News Front",
-          "url": "https://plus.maths.org/happy-birthday-london-underground",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
           "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "A simple trick to fix the data center debate",
-          "summary": "Article URL: https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/ Comments URL: https://news.ycombinator.com/item?id=51019021 Points: 5 # Comments: 0",
+          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+          "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 8 # Comments: 1",
           "source": "Hacker News Front",
-          "url": "https://andymasley.com/writing/a-simple-trick-to-fix-the-data-center/",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
           "time": "just now",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
-          "summary": "Article URL: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03 Comments URL: https://news.ycombinator.com/item?id=51018766 Points: 46 # Comments: 8",
+          "title": "Inference Engineering for Decision Models",
+          "summary": "Article URL: https://www.baseten.co/blog/inference-engineering-for-decision-models/ Comments URL: https://news.ycombinator.com/item?id=51025904 Points: 15 # Comments: 0",
           "source": "Hacker News Front",
-          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+          "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "JP Morgan AI Tracker report [pdf]",
-          "summary": "Article URL: https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf Comments URL: https://news.ycombinator.com/item?id=51018567 Points: 10 # Comments: 1",
+          "title": "Shellvetica",
+          "summary": "Article URL: https://eieio.games/shellvetica/ Comments URL: https://news.ycombinator.com/item?id=51025885 Points: 251 # Comments: 47",
           "source": "Hacker News Front",
-          "url": "https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/ai-tracker-amv.pdf",
+          "url": "https://eieio.games/shellvetica/",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-          "summary": "Article URL: https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/ Comments URL: https://news.ycombinator.com/item?id=51018481 Points: 35 # Comments: 6",
-          "source": "Hacker News Front",
-          "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung anno",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
           "time": "1h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-          "summary": "Article URL: https://github.com/utmapp/UTM/releases/tag/v5.0.8 Comments URL: https://news.ycombinator.com/item?id=51018472 Points: 90 # Comments: 1",
+          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+          "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "OSS Scanner: Early results and updates",
+          "summary": "Article URL: https://www.anthropic.com/research/oss-scanner-dec-2026 Comments URL: https://news.ycombinator.com/item?id=51025439 Points: 30 # Comments: 15",
           "source": "Hacker News Front",
-          "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Beating optimized CUDA with ordinary Rust",
+          "summary": "Article URL: https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/ Comments URL: https://news.ycombinator.com/item?id=51025260 Points: 118 # Comments: 41",
+          "source": "Hacker News Front",
+          "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Anthropic doesn't need you forever",
+          "summary": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking ",
+          "source": "Hacker News Front",
+          "url": "https://news.ycombinator.com/item?id=51025030",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "WLBR is born: help us fund GIMP",
-          "summary": "Article URL: https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/ Comments URL: https://news.ycombinator.com/item?id=51018319 Points: 62 # Comments: 32",
-          "source": "Hacker News Front",
-          "url": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
+          "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+          "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety resear",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
-        },
-        {
-          "title": "The Aurora Beta is here",
-          "summary": "Article URL: https://aurorasilicon.org/blog/aurora-beta/ Comments URL: https://news.ycombinator.com/item?id=51018318 Points: 12 # Comments: 2",
-          "source": "Hacker News Front",
-          "url": "https://aurorasilicon.org/blog/aurora-beta/",
-          "time": "2h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Can decoding dog DNA explain how genes influence personality?",
-          "summary": "Article URL: https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality Comments URL: https://news.ycombinator.com/item?id=51018215 Points: 18 # Comments: 7",
-          "source": "Hacker News Front",
-          "url": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-          "time": "2h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
-          "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ...查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/120623",
-          "time": "3h ago",
-          "tags": [],
-          "market": "中国"
         }
       ]
     },
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
+          "title": "Animating worlds",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/animating-worlds"
+        },
+        {
+          "idx": 2,
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "title": "Bringing real-time security oversight to AI agents",
           "src": "Google DeepMind",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "title": "An update on OpenAI’s approach to safety cases",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/openai-safety-cases-update"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "title": "Opening an OpenAI Office in Canada",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/opening-an-openai-office-in-canada"
-        },
-        {
-          "idx": 5,
-          "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-          "src": "HuggingFace Daily",
-          "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
         }
       ],
       "aiBrief": {
@@ -274,11 +274,20 @@
       },
       "news": [
         {
+          "title": "Animating worlds",
+          "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/animating-worlds",
+          "time": "18h ago",
+          "tags": [],
+          "market": null
+        },
+        {
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "time": "11h ago",
+          "time": "23h ago",
           "tags": [],
           "market": null
         },
@@ -287,7 +296,7 @@
           "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
           "source": "Google DeepMind",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "16h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -296,7 +305,7 @@
           "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/openai-safety-cases-update",
-          "time": "18h ago",
+          "time": "1d ago",
           "tags": [],
           "market": null
         },
@@ -314,7 +323,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -323,7 +332,7 @@
           "summary": "",
           "source": "HuggingFace Daily",
           "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -332,7 +341,7 @@
           "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/voyager",
-          "time": "1d ago",
+          "time": "2d ago",
           "tags": [],
           "market": null
         },
@@ -353,15 +362,6 @@
           "time": "2d ago",
           "tags": [],
           "market": null
-        },
-        {
-          "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-          "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-          "time": "2d ago",
-          "tags": [],
-          "market": null
         }
       ]
     },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss"
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 2,
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+          "title": "Argentina approves tax breaks to attract AI data centre investment",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Why ancient Greece and Rome still matter to the European far right",
+          "title": "Is NATO still fit for purpose? Military chief on a changing threat",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 5,
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss"
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-          "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-          "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+          "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Why ancient Greece and Rome still matter to the European far right",
-          "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+          "title": "Argentina approves tax breaks to attract AI data centre investment",
+          "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+          "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
-          "summary": "This is a breaking news story.",
+          "title": "Is NATO still fit for purpose? Military chief on a changing threat",
+          "summary": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
-          "time": "just now",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
-          "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+          "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
+          "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "People in Lebanon adapt to protests and road closures",
+          "summary": "People in Lebanon are affected by road closures as pro-Hezbollah protests enter their fourth week.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
-          "summary": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-          "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+          "title": "Settler raids and demolitions mount as Israel pushes ‘Greater Jerusalem’",
+          "summary": "Masked settler attacks, home demolitions and 'Greater Jerusalem' settlement plans squeeze West Bank Palestinians.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "It’s December, and coats stay on the racks as warmer temperatures leave retailers cold",
-          "summary": "Companies are adjusting materials, product mix and stock calendars to account for changes in the climate",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/68636b3b-2172-4769-a69f-285fe5175d4c?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "title": "Spain withdraws from Eurovision over Gaza for second consecutive year",
+          "summary": "The country is the third to boycott next year's competition after Ireland and the Netherlands.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/23/spain-withdraws-from-eurovision-over-gaza-for-second-consecutive-year?traffic_source=rss",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
-          "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+          "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Tell AI to keep it brief when suing bosses, judge tells litigants",
-          "summary": "Guidance reflects growing concerns over strains in employment tribunal system in England and Wales",
+          "title": "High PCE inflation reinforces hawkish Fed stance",
+          "summary": "Headline inflation was stronger than expected in November",
           "source": "FT World",
-          "url": "https://www.ft.com/content/058e8205-8a60-49b9-9899-e2241c17ff43?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/59e770d3-5796-426e-8d5a-384eb91b2446",
+          "time": "2h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
+          "title": "Pepper International CEO Sees Bumpy Ride for Markets",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video"
         },
         {
           "idx": 2,
-          "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
+          "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover"
         },
         {
           "idx": 3,
-          "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
+          "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls"
         },
         {
           "idx": 4,
-          "title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
+          "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries"
         },
         {
           "idx": 5,
-          "title": "Louis Vuitton Faces Sales Drop in China",
+          "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Yen Watchers Divided on Prospect for Currency to Rebound in 2027",
-          "summary": "Currency strategists are split on whether 2027 will bring relief for the yen or another year of pain.",
+          "title": "Pepper International CEO Sees Bumpy Ride for Markets",
+          "summary": "The uncertain path for interest rates is among the biggest risks facing investors heading into 2027. Pepper International CEO Carol Pepper joins Bloomberg TV and Radio to discuss the risk of further rate hikes and a pote",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/yen-watchers-divided-on-prospect-for-currency-to-rebound-in-2027",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/pepper-international-ceo-sees-bumpy-ride-for-markets-video",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Swiss Stocks Are Getting Expensive, Testing Their Haven Appeal",
-          "summary": "The defensive tilt that made Switzerland’s stock market a winner in 2026 has also left it historically expensive, raising doubts about whether being a haven from the volatile AI trade is enough to sustain gains.",
+          "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
+          "summary": "A large foreign investment in US President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/swiss-stocks-are-getting-expensive-testing-their-haven-appeal",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Afghanistan Says Pakistan Airstrike Kills 12 as Tensions Climb",
-          "summary": "Afghanistan said Pakistan conducted an airstrike on its eastern border region on Wednesday, killing 12 civilians and injuring many more, the second such strike in weeks.",
+          "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+          "summary": "Lennar Corp. stock is on pace for its worst year since 2008 as elevated borrowing costs and inflation have kept prospective homebuyers on the sidelines.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/afghanistan-says-pakistan-airstrike-kills-12-as-tensions-climb",
-          "time": "just now",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ex-Central Bank Chief Will Become Serbia’s Premier, Report Says",
-          "summary": "A former governor of the National Bank of Serbia is set to lead the Balkan country’s next government following the ouster of the veteran leader Aleksandar Vucic and his party in October election, the regional broadcaster",
+          "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+          "summary": "Russia’s gasoline pump prices rose at the slowest pace in five weeks as fewer Ukrainian attacks on the country’s oil refineries allowed them to restore processing.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-23/former-serbia-central-bank-chief-soskic-named-pm-designate-n1",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Louis Vuitton Faces Sales Drop in China",
-          "summary": "Louis Vuitton is losing its grip on one of its most important markets, with sales in China tumbling. The downturn is putting fresh pressure on parent company LVMH and billionaire Bernard Arnault, who's now overseeing a r",
+          "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
+          "summary": "US junk-rated companies will face mounting strains over the next three years as $1.7 trillion in debt comes due and funding costs stay elevated, according to Oaktree Capital Management.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/louis-vuitton-faces-sales-drop-in-china-video",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "How Younger Wealth Is Reshaping Private Jet Travel",
-          "summary": "A new generation of wealthy travelers is transforming private aviation, prioritizing flexibility, connectivity and family experiences over aircraft ownership. With 47 percent of VistaJet’s first-time private flyers now u",
+          "title": "What Makes A \"Nollywood\" Film?",
+          "summary": "What’s makes a Nollywood film? On Bloomberg This Weekend, David Gura and Christina Ruffini sat down with the Esiri brothers to talk about how the industry is growing (Source: Bloomberg)",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-23/how-younger-wealth-is-reshaping-private-jet-travel-video",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "The stock market winners and losers of 2026",
-          "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+          "title": "In tomorrow’s markets, what will abide?",
+          "summary": "The leaders of digital monopolies see their golden age slipping away",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
-          "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "title": "US Stocks Rise as Key Inflation Print Cools, Nvidia Recovers",
+          "summary": "US stocks advanced on Wednesday as shares in Nvidia Corp. and other chipmakers steadied from the previous day’s losses, and after data that showed consumer spending picked up in November while a gauge of underlying infla",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-stock-futures-steady-as-traders-await-key-pce-inflation-print",
+          "time": "5h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Capex is set to slow. That is a potential warning sign for earnings",
-          "summary": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+          "title": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+          "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+          "time": "6h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Chinese investors pile back into US stocks",
-          "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-          "time": "2h ago",
+          "title": "Hiroshima and Nagasaki: The Radiation Secret",
+          "summary": "Eighty years after the US dropped atomic bombs on the Japanese cities of Hiroshima and Nagasaki, the true dangers of radiation are still being uncovered. Bloomberg Investigates reveals how American scientists studied the",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-23/hiroshima-and-nagasaki-the-radiation-secret-video",
+          "time": "9h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 06:46 UTC",
+      "updated": "Updated 18:25 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Ask HN: Anyone here run A/B tests in physical stores?",
+          "title": "Which business valuation method for pre-revenue startup?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018893"
+          "url": "https://news.ycombinator.com/item?id=51026369"
         },
         {
           "idx": 2,
-          "title": "Ask HN: Tracker Website for Math Hypotheses / Conjectures Proven over a Range?",
+          "title": "Ask HN: Nuclear Fusion at Home",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018734"
+          "url": "https://news.ycombinator.com/item?id=51026258"
         },
         {
           "idx": 3,
-          "title": "Ask HN: Why don't we accelerate AI faster?",
+          "title": "LiteLLM is being exploited for unauthenticated ACE in the wild",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018530"
+          "url": "https://news.ycombinator.com/item?id=51026157"
         },
         {
           "idx": 4,
-          "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
+          "title": "Ask HN: Is the software you encounter in the world getting faster?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51017538"
+          "url": "https://news.ycombinator.com/item?id=51026150"
         },
         {
           "idx": 5,
-          "title": "Ask HN: AI Labs, are there adults in the room?",
+          "title": "Ask HN: Has anyone started migrating to post-quantum cryptography?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51017485"
+          "url": "https://news.ycombinator.com/item?id=51025581"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "Ask HN: Anyone here run A/B tests in physical stores?",
-          "summary": "I worked a lot on A/B tests for websites at my last job, where you mostly just split the visitors into two groups and compare them. I'm trying to understand how people do this in physical stores, because you can't really",
+          "title": "Which business valuation method for pre-revenue startup?",
+          "summary": "Hi, I have a pre revenue startup but I am unable to calculate the right valuation for my startup. I have got an Angel investor who wants to invest in my business but I require the current company valuation for it. Accord",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018893",
+          "url": "https://news.ycombinator.com/item?id=51026369",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Tracker Website for Math Hypotheses / Conjectures Proven over a Range?",
-          "summary": "Only know so much math but given new AI-assisted math proofs I've seen there seem to be conjectures and hypotheses (?) proven to hold within a range of numbers (say zero to 1 trillion). It doesn't prove the pattern will ",
+          "title": "Ask HN: Nuclear Fusion at Home",
+          "summary": "A 12yo kid (Jackson Oswalt) managed to achieve nuclear fusion in his playroom back in 2018 using stuff he bought on eBay Now that we have AI, I feel like this should be relatively easy and cheap to pull off (obviously, i",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018734",
+          "url": "https://news.ycombinator.com/item?id=51026258",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "LiteLLM is being exploited for unauthenticated ACE in the wild",
+          "summary": "https://github.com/BerriAI/litellm/security/advisories/GHSA-pr9m-xfj5-j534 https://github.com/BerriAI/litellm/security/advisories/GHSA-w3rf-r5cc-8jcg These two are being combined for arbitrary code execution in the wild.",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51026157",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Is the software you encounter in the world getting faster?",
+          "summary": "I noticed while using a self-checkout at Target for the first time a while that, while they have not done any visibly replacement of the machines, the software interface experience is ... almost pleasantly realtime? Is a",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51026150",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Has anyone started migrating to post-quantum cryptography?",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=51025581 Points: 4 # Comments: 2",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51025581",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Why don't we accelerate AI faster?",
-          "summary": "I want someone who is part of the safety community (or anyone) to explain why we can't do this. Why would we pause AI now, when it is smart enough to do white-collar work, but not smart enough to solve cancer. This is be",
+          "title": "OpenAI also becomes unusable – what next?",
+          "summary": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejec",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51018530",
-          "time": "1h ago",
+          "url": "https://news.ycombinator.com/item?id=51025085",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "[Ask HN] What does it mean to be a Tech Lead in the AI era?",
-          "summary": "What should a tech lead be doing differently today from 2 years ago? Comments URL: https://news.ycombinator.com/item?id=51017538 Points: 9 # Comments: 4",
+          "title": "Anthropic doesn't need you forever",
+          "summary": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51017538",
-          "time": "4h ago",
+          "url": "https://news.ycombinator.com/item?id=51025030",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: AI Labs, are there adults in the room?",
-          "summary": "Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing. I'm not even talking about the constant barrage of massive hacks across the world, but i'm ",
+          "title": "Shared memory: Connect your codex and antigravity to Duet",
+          "summary": "This is a purely take your timeback tool, The best thing about duet is it can keep track on what you have assigned to it, so I have been using duet for a while now and other PAs, the problem arises when switching between",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51017485",
-          "time": "4h ago",
+          "url": "https://news.ycombinator.com/item?id=51024651",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "How long until CS professors start quitting?",
-          "summary": "I've got to imagine some of them are feeling futility? Or are they just refocusing their efforts to AI? I can't imagine teaching CS101 gives much satisfaction any longer, but how about it? Comments URL: https://news.ycom",
+          "title": "Ask HN: Local Git worktree almost melt my MacBook",
+          "summary": "Played some time ago with parallel agent execution. And, obviously, started with worktrees, convenient way to work with a few instances of repository. I have already local git setup, so it was quite natural to use local ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51017363",
-          "time": "4h ago",
+          "url": "https://news.ycombinator.com/item?id=51024241",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Are SKILL.md files still worth it?",
-          "summary": "Six months ago I was writing SKILL.md files for everything: release checklists, code review norms etc etc. Lately I've noticed I barely maintain them, and half the time the agent either ignores half the file or does fine",
+          "title": "Ask HN: Have you noticed a significant decline in Goolge Maps/Auto this week?",
+          "summary": "I am speaking of consumer services. This is most prominent during Android auto. They are clearly using a lower end Speech to Text model. It performs even worse than the on device Google Assistant did last year. I also fo",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51016505",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-          "summary": "On December 8, the page said: > What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs. https://web.archive.org/web/2026120822",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Tell HN: Claude ends support for DSA and DH on January 4",
-          "summary": "Just got this email from Anthropic about an hour ago: From January 4, 2027, Claude will no longer support DSA signatures or finite field Diffie-Hellman (DH) key exchange in chats, cloud sessions, Cowork, and SSH connecti",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51016198",
-          "time": "6h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Where do you run your self-hosted inference servers (DGX Station etc.)?",
-          "summary": "My startup is considering buying a single NVidia GB300 server (a DGX Station or similar). We all work remote and so the options right now are for someone to run this in their home or pay to colo it (which is especially a",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51016029",
-          "time": "6h ago",
+          "url": "https://news.ycombinator.com/item?id=51023725",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-23T06:46:14.808Z"
+  "generatedAt": "2026-12-23T18:25:46.109Z"
 }
