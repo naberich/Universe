@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Goodbye, Indie Hacking",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
           "src": "Hacker News Front",
-          "url": "https://www.coryzue.com/writing/the-end-of-an-era/"
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
         },
         {
           "idx": 2,
-          "title": "99 元，给新的一年留一点惊喜",
-          "src": "少数派",
-          "url": "https://sspai.com/post/121563"
+          "title": "Global Blackboard service outage due to security incident",
+          "src": "Hacker News Front",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq"
         },
         {
           "idx": 3,
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "src": "Hacker News Front",
-          "url": "https://github.com/rysana-os/ftlc"
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/"
         },
         {
           "idx": 4,
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
+          "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
           "src": "Hacker News Front",
-          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/"
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
         },
         {
           "idx": 5,
-          "title": "Thin NbP wires outperform copper in computer chips",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
           "src": "Hacker News Front",
-          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/"
+          "url": "https://github.com/CyberTofue/Superintelligence-1"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "Goodbye, Indie Hacking",
-          "summary": "Article URL: https://www.coryzue.com/writing/the-end-of-an-era/ Comments URL: https://news.ycombinator.com/item?id=51057482 Points: 69 # Comments: 47",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 66 # Comments: 14",
           "source": "Hacker News Front",
-          "url": "https://www.coryzue.com/writing/the-end-of-an-era/",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Global Blackboard service outage due to security incident",
+          "summary": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 14 # Comments: 4",
+          "source": "Hacker News Front",
+          "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+          "summary": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162 Points: 128 # Comments: 33",
+          "source": "Hacker News Front",
+          "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "summary": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 109 # Comments: 70",
+          "source": "Hacker News Front",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "summary": "Article URL: https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna Comments URL: https://news.ycombinator.com/item?id=51062008 Points: 142 # Comments: 66",
+          "source": "Hacker News Front",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
+          "source": "Hacker News Front",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+          "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "99 元，给新的一年留一点惊喜",
-          "summary": "我们又挑了四件好玩的小东西，组成了年前的最后一波盲盒：「少数派新年数码盲盒」。查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/121563",
+          "title": "The Bitter Lesson of Biology",
+          "summary": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 37 # Comments: 35",
+          "source": "Hacker News Front",
+          "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
           "time": "2h ago",
           "tags": [],
-          "market": "中国"
+          "market": "欧美"
         },
         {
-          "title": "FTLC is a _fast_ C and C++ compiler",
-          "summary": "Article URL: https://github.com/rysana-os/ftlc Comments URL: https://news.ycombinator.com/item?id=51056627 Points: 21 # Comments: 5",
+          "title": "We are investigating a security incident affecting the Gem platform",
+          "summary": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 49 # Comments: 33",
           "source": "Hacker News Front",
-          "url": "https://github.com/rysana-os/ftlc",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "In-browser STM32 bare metal Arduino-like IDE",
-          "summary": "Article URL: https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/ Comments URL: https://news.ycombinator.com/item?id=51056331 Points: 31 # Comments: 2",
-          "source": "Hacker News Front",
-          "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Thin NbP wires outperform copper in computer chips",
-          "summary": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 55 # Comments: 32",
-          "source": "Hacker News Front",
-          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Dolphin Progress Release 2612",
-          "summary": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 92 # Comments: 20",
-          "source": "Hacker News Front",
-          "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "A look back at the European unicorns of 2026",
-          "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-          "time": "7h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "time": "7h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Evil Attractor States in LLMs",
-          "summary": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 163 # Comments: 102",
-          "source": "Hacker News Front",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "time": "7h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "150 Years of the Telephone",
-          "summary": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 82 # Comments: 24",
-          "source": "Hacker News Front",
-          "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
-          "time": "8h ago",
+          "url": "https://status.gem.com",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,7 +194,7 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
@@ -305,7 +305,7 @@
           "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
           "source": "Google DeepMind",
           "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "3d ago",
+          "time": "4d ago",
           "tags": [],
           "market": null
         },
@@ -314,7 +314,7 @@
           "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/openai-safety-cases-update",
-          "time": "3d ago",
+          "time": "4d ago",
           "tags": [],
           "market": null
         },
@@ -350,7 +350,7 @@
           "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/voyager",
-          "time": "4d ago",
+          "time": "5d ago",
           "tags": [],
           "market": null
         },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "War and inflation define uncertain future prospects for Iranians",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss"
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 2,
-          "title": "17 people killed in landslides and floods in Ecuador",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss"
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
         },
         {
           "idx": 4,
-          "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+          "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss"
         },
         {
           "idx": 5,
-          "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
         }
       ],
       "aiBrief": {
@@ -451,91 +451,91 @@
       },
       "news": [
         {
-          "title": "War and inflation define uncertain future prospects for Iranians",
-          "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "17 people killed in landslides and floods in Ecuador",
-          "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Government versus Hezbollah: Can Lebanon’s political system change?",
-          "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
-          "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "North Korea’s leader attends opening of ski resort with daughter in tow",
-          "summary": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-          "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "US warship spotted near Cuba as military tensions escalate",
-          "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+          "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+          "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Japan's defence minister admits communication failures in soldier's death",
-          "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-          "time": "1h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-          "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+          "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
+          "summary": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "The Iranian women defying singing ban",
-          "summary": "A new generation of female singers is challenging restrictions on artistic freedom",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/f2ab7116-36d9-4e14-b683-532a79d6292c",
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Hezbollah supporters block Beirut airport road as protests resume",
+          "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ukrainian war widow joins border guards after husband’s death",
+          "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
+          "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "US storm continues to disrupt holiday travel",
+          "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
           "time": "1h ago",
           "tags": [],
           "market": null
@@ -549,38 +549,38 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "微视频｜“新”在中国",
-          "src": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm"
-        },
-        {
-          "idx": 2,
           "title": "疫情防控措施优化 各地复商复市进行时",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207168.htm"
         },
         {
-          "idx": 3,
+          "idx": 2,
           "title": "国家卫健委发布新冠病毒疫苗第二剂次加强免疫接种实施方案",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207117.htm"
         },
         {
-          "idx": 4,
+          "idx": 3,
           "title": "心血管病患者一旦感染新冠病毒，居家应该注意什么，如何避免基础病加重，何时需要去就医……【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207057.htm"
         },
         {
-          "idx": 5,
+          "idx": 4,
           "title": "老年人现在打疫苗晚不晚？受基础病影响的能不能打？独居老人是否有必要接种？【科学防疫小贴士】",
           "src": "新华社要闻",
           "url": "http://www.news.cn/politics/2022-12/14/c_1129207047.htm"
+        },
+        {
+          "idx": 5,
+          "title": "为什么不再公布无症状感染者相关信息？中疾控专家解读",
+          "src": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207083.htm"
         }
       ],
       "aiBrief": {
@@ -627,15 +627,6 @@
         ]
       },
       "news": [
-        {
-          "title": "微视频｜“新”在中国",
-          "summary": "新时代的中国，日新月异。",
-          "source": "新华社要闻",
-          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
-          "time": "recent",
-          "tags": [],
-          "market": null
-        },
         {
           "title": "疫情防控措施优化 各地复商复市进行时",
           "summary": "近日，全国多地加大复商复市力度，有序恢复正常生产生活秩序。",
@@ -716,6 +707,15 @@
           "time": "recent",
           "tags": [],
           "market": null
+        },
+        {
+          "title": "微视频｜“新”在中国",
+          "summary": "新时代的中国，日新月异。",
+          "source": "新华社要闻",
+          "url": "http://www.news.cn/politics/2022-12/14/c_1129207254.htm",
+          "time": "recent",
+          "tags": [],
+          "market": null
         }
       ]
     },
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1"
+          "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald"
         },
         {
           "idx": 2,
-          "title": "China dominates DR Congo mining despite US drive for share of spoils",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1"
+          "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video"
         },
         {
           "idx": 3,
-          "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+          "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban"
         },
         {
           "idx": 4,
-          "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+          "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods"
         },
         {
           "idx": 5,
-          "title": "The wild year in the world’s hottest stock market",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1"
+          "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels"
         }
       ],
       "aiBrief": {
@@ -806,11 +806,56 @@
       },
       "news": [
         {
+          "title": "More Than Dozen Air Force Tankers Land in Florida: Miami Herald",
+          "summary": "More than a dozen US Air Force aerial-refueling tankers flew to Florida on Friday and Saturday, Miami Herald reports, citing open-source flight-tracking data.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/more-than-dozen-air-force-tankers-land-in-florida-miami-herald",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+          "summary": "Bloomberg Sports Reporters Randall Williams and Vanessa Perdomo join Bloomberg This Weekend to discuss how Major League Baseball’s lockout and dispute over a proposed salary cap could jeopardize the 2027 season while cre",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+          "summary": "Tankers carrying Russian liquefied natural gas are rushing to make it to the European Union by New Year’s Eve, as the region’s ban on seaborne supplies from the country looms.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+          "time": "3h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
+          "summary": "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+          "time": "4h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "EU’s Gas-Buffer Depletion Slows With Stocks Back at 2021 Levels",
+          "summary": "Depletion of Europe’s natural gas buffers slowed this month, with inventories — which started winter at a historic low — inching back to 2021 levels.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+          "time": "8h ago",
+          "tags": [],
+          "market": null
+        },
+        {
           "title": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
           "summary": "Fintechs have been battling to combat financial crime after winning millions of customers",
           "source": "FT Markets",
           "url": "https://www.ft.com/content/c2d34edd-4e66-4bd5-a8b4-ac89245af20b?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "time": "12h ago",
           "tags": [],
           "market": null
         },
@@ -819,7 +864,7 @@
           "summary": "A year after a deal was reached by Trump, America has made scant progress in securing minerals from central Africa",
           "source": "FT Markets",
           "url": "https://www.ft.com/content/394c81c5-5f26-4f86-a682-5a9c3c519cee?syn-25a6b1a6=1",
-          "time": "1h ago",
+          "time": "12h ago",
           "tags": [],
           "market": null
         },
@@ -828,16 +873,7 @@
           "summary": "China plans to regulate production capacity in the solar and lithium-battery industries next year as part of efforts to tackle “disorderly and irrational competition.”",
           "source": "Bloomberg Markets",
           "url": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
-          "summary": "The directive from Malaysia’s king, Sultan Ibrahim Iskandar, that United Malays National Organisation cabinet members who resigned should remain in their roles does not apply to party chief Ahmad Zahid Hamidi, Bernama ci",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-          "time": "3h ago",
+          "time": "12h ago",
           "tags": [],
           "market": null
         },
@@ -846,25 +882,7 @@
           "summary": "Millions of South Koreans have experienced elation and despair as they bet on an extraordinary boom",
           "source": "FT Markets",
           "url": "https://www.ft.com/content/c490e10a-9e34-400b-9f79-5254abefd263?syn-25a6b1a6=1",
-          "time": "4h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Kyiv Missile Attack Injures 11 After Christmas Truce Ends",
-          "summary": "A Russian ballistic missile attack on Kyiv injured at least 11 people hours after a two-day Christmas ceasefire brokered by US President Donald Trump ended, according to the Kyiv City Military Administration.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/kyiv-comes-under-ballistic-missile-attack-after-christmas-truce",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-          "summary": "Britons are increasingly using the post-Christmas sales to stock up on everyday essentials rather than splash out on pricey items, as the cost-of-living squeeze reshapes one of the year’s biggest shopping events.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-          "time": "6h ago",
+          "time": "15h ago",
           "tags": [],
           "market": null
         },
@@ -873,25 +891,7 @@
           "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of ‘Great American Investments: A History of the Bold Initiatives that Shaped a Nation.’ They discuss the payoffs of Am",
           "source": "Bloomberg Markets",
           "url": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-          "time": "8h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Charley Ellis on the Power of Compounding",
-          "summary": "Barry speaks with investment consultant Charles D. Ellis, Founder of Greenwich Associates and author of 'Great American Investments: A History of the Bold Initiatives that Shaped a Nation.' They discuss the payoffs of Am",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-          "time": "8h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks",
-          "summary": "Easing US monetary policy along with continued demand from central banks and ETFs are likely to drive prices higher",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/785df7b2-734c-4cba-85da-c88e57dade7d?syn-25a6b1a6=1",
-          "time": "16h ago",
+          "time": "18h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 06:52 UTC",
+      "updated": "Updated 17:08 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
+          "title": "Ask HN: What is with the whole stop reading code posts?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057847"
+          "url": "https://news.ycombinator.com/item?id=51063238"
         },
         {
           "idx": 2,
-          "title": "Ask HN: What do you want to build with software factory?",
+          "title": "Ask HN: Which programming languages will die due to coding agents in 2027?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057710"
+          "url": "https://news.ycombinator.com/item?id=51063118"
         },
         {
           "idx": 3,
-          "title": "Ask HN: Which is your favorite math topic and book(s) that taught you the topic?",
+          "title": "Ultra Consumerist Software Economy: When Tokens Replace Reuse",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057709"
+          "url": "https://news.ycombinator.com/item?id=51063089"
         },
         {
           "idx": 4,
-          "title": "What's the best possible security practices for Vibecoder Should Follow?",
+          "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057319"
+          "url": "https://news.ycombinator.com/item?id=51062685"
         },
         {
           "idx": 5,
-          "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
+          "title": "Tell HN: Why is this running? witr turns 1",
           "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057259"
+          "url": "https://news.ycombinator.com/item?id=51062643"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "What are the disadvantages of LLMs or AI? Why so few people are talking them?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51057847 Points: 2 # Comments: 1",
+          "title": "Ask HN: What is with the whole stop reading code posts?",
+          "summary": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The ",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057847",
+          "url": "https://news.ycombinator.com/item?id=51063238",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Which programming languages will die due to coding agents in 2027?",
+          "summary": "Comments URL: https://news.ycombinator.com/item?id=51063118 Points: 1 # Comments: 1",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51063118",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ultra Consumerist Software Economy: When Tokens Replace Reuse",
+          "summary": "We are moving toward an ultra consumerist software economy. What is happening is what has already happened in our society: at a certain point, we were able to produce more than we needed, and what ends up happening is th",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51063089",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Is the \"Lean Startup\" Approach Dead in 2026?",
+          "summary": "I was just wondering what the HN crowd thinks about this. The gist of the lean startup method is build a simple MVP, put it in front of customers, learn from their feedback, and improve it. Is this still the way to go af",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51062685",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: What do you want to build with software factory?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51057710 Points: 1 # Comments: 0",
+          "title": "Tell HN: Why is this running? witr turns 1",
+          "summary": "Exactly a year ago today, I first introduced witr to the world via Show HN. What followed in the year is beyond anything I had imagined. witr was created around a simple idea, to answer why something is running on a mach",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057710",
+          "url": "https://news.ycombinator.com/item?id=51062643",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Which is your favorite math topic and book(s) that taught you the topic?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51057709 Points: 2 # Comments: 1",
+          "title": "Ask HN: Any experience using AI tools to help a kid with high school math?",
+          "summary": "I am thinking of working with my kid on math study with Google Antigravity, or any other AI agent. I was planning to scan her textbook and exam papers, and feed them to an agent. And I am also looking for proven skills/p",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057709",
+          "url": "https://news.ycombinator.com/item?id=51062092",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "What's the best possible security practices for Vibecoder Should Follow?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51057319 Points: 1 # Comments: 1",
+          "title": "Attack yourself using DeepSeek API",
+          "summary": "I wanted to protect myself from AI driven attacks. So the simplest solution was to attack/pentest yourself. Claude and codex refused and I can't self-host. So I used DeepSeek harness with API key to attack our prod serve",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057319",
+          "url": "https://news.ycombinator.com/item?id=51062079",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Everyone is building something and no one is using anything",
+          "summary": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51061881",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Ask HN: Why do online retailers block AI access?",
+          "summary": "I ask my LLM which product to buy and give a link and almost always it says that site is blocked. I would have thought retailers would welcome instead of block robots of all sorts? Comments URL: https://news.ycombinator.",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51061446",
           "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Non-AI YouTube creators focused on engineering, science, history, etc.",
-          "summary": "My YouTube algorithm has always had a good smattering of engineering, science, and history content, but lately that genre of videos has been completely taken over by AI-generated slop: an AI script, voiced over by Eleven",
+          "title": "Built AXIOM a new search engine with vector embedding and bm25",
+          "summary": "I was concerned about the changing the search engines with AI and showing fake information and tracking happening and it create a privacy problem while searching and for general search it is almost like providing your ro",
           "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057259",
+          "url": "https://news.ycombinator.com/item?id=51061366",
           "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Do you believe Anthropic is honoring opt-outs?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51057123 Points: 8 # Comments: 1",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51057123",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Where does your tech stack fall short in LLM-driven development?",
-          "summary": "I've begun to see many programming languages and frameworks making the case for why they're particularly well suited to the AI era. For example: https://rubyonrails.org/ai https://developers.googleblog.com/why-go-is-an-i",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51056995",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Christmas bar should be red and white",
-          "summary": "Not red and black. Merry Christmas! Comments URL: https://news.ycombinator.com/item?id=51056936 Points: 6 # Comments: 3",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51056936",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Which non-fiction books or videos have you been enjoying?",
-          "summary": "Comments URL: https://news.ycombinator.com/item?id=51056283 Points: 1 # Comments: 1",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51056283",
-          "time": "5h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Ask HN: Claude reset burned under 12 hours",
-          "summary": "Like many Claude users, the 25 Dec reset was too close to my weekly reset. So I decided to run 3 tasks on Max with Ultracode and went to bed, to my surprise I woke up to “the weekly quota at 2x“ gone in about 12 hours. A",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51055923",
-          "time": "5h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-26T06:52:55.261Z"
+  "generatedAt": "2026-12-26T17:08:35.988Z"
 }
