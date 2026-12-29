@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-          "src": "少数派",
-          "url": "https://sspai.com/post/121807"
+          "title": "SBCL 2.7.0 Released",
+          "src": "Hacker News Front",
+          "url": "https://sbcl.org/news.html#2.7.0"
         },
         {
           "idx": 2,
-          "title": "AI Is Making Everything Sound the Same",
+          "title": "Ask HN: What is the end game of AI?",
           "src": "Hacker News Front",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
+          "url": "https://news.ycombinator.com/item?id=51108165"
         },
         {
           "idx": 3,
-          "title": "rm -rf /usr (2011)",
+          "title": "Discovery of radio emission from the exoplanet β Pictoris b",
           "src": "Hacker News Front",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"
+          "url": "https://arxiv.org/abs/2609.16720"
         },
         {
           "idx": 4,
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
+          "title": "The great de-skilling of tech workers",
           "src": "Hacker News Front",
-          "url": "https://emeraldbook.org/news/dec-2526-2/"
+          "url": "https://johncodes.com/archive/2026/12-29-im-angry/"
         },
         {
           "idx": 5,
-          "title": "Gratitude in the Time of Private Equity",
+          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
           "src": "Hacker News Front",
-          "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/"
+          "url": "https://osano.ai/words/anthropic-is-evil"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
-          "summary": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/121807",
+          "title": "SBCL 2.7.0 Released",
+          "summary": "Article URL: https://sbcl.org/news.html#2.7.0 Comments URL: https://news.ycombinator.com/item?id=51108402 Points: 6 # Comments: 0",
+          "source": "Hacker News Front",
+          "url": "https://sbcl.org/news.html#2.7.0",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Ask HN: What is the end game of AI?",
+          "summary": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they d",
+          "source": "Hacker News Front",
+          "url": "https://news.ycombinator.com/item?id=51108165",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Discovery of radio emission from the exoplanet β Pictoris b",
+          "summary": "Article URL: https://arxiv.org/abs/2609.16720 Comments URL: https://news.ycombinator.com/item?id=51108037 Points: 4 # Comments: 0",
+          "source": "Hacker News Front",
+          "url": "https://arxiv.org/abs/2609.16720",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The great de-skilling of tech workers",
+          "summary": "Article URL: https://johncodes.com/archive/2026/12-29-im-angry/ Comments URL: https://news.ycombinator.com/item?id=51107861 Points: 20 # Comments: 7",
+          "source": "Hacker News Front",
+          "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "summary": "Article URL: https://osano.ai/words/anthropic-is-evil Comments URL: https://news.ycombinator.com/item?id=51107845 Points: 93 # Comments: 43",
+          "source": "Hacker News Front",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+          "summary": "Article URL: https://github.com/kpdyer/dualcoll Comments URL: https://news.ycombinator.com/item?id=51107070 Points: 49 # Comments: 9",
+          "source": "Hacker News Front",
+          "url": "https://github.com/kpdyer/dualcoll",
           "time": "1h ago",
           "tags": [],
-          "market": "中国"
+          "market": "欧美"
         },
         {
-          "title": "AI Is Making Everything Sound the Same",
-          "summary": "Article URL: https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/ Comments URL: https://news.ycombinator.com/item?id=51099528 Points: 87 # Comments: 41",
+          "title": "Europe's Electricity, Live",
+          "summary": "Article URL: https://380kv.eu/ Comments URL: https://news.ycombinator.com/item?id=51106419 Points: 251 # Comments: 71",
           "source": "Hacker News Front",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
+          "url": "https://380kv.eu/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "rm -rf /usr (2011)",
-          "summary": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 49 # Comments: 10",
+          "title": "TSMC is looking to raise prices by 5% to 10% next year",
+          "summary": "Article URL: https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/ Comments URL: https://news.ycombinator.com/item?id=51106320 Points: 54 # Comments: 9",
           "source": "Hacker News Front",
-          "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+          "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
           "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Every \"rogue AI\" incident was prompted to go rogue",
-          "summary": "Article URL: https://emeraldbook.org/news/dec-2526-2/ Comments URL: https://news.ycombinator.com/item?id=51098769 Points: 259 # Comments: 136",
+          "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "summary": "Article URL: https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/ Comments URL: https://news.ycombinator.com/item?id=51106096 Points: 20 # Comments: 0",
           "source": "Hacker News Front",
-          "url": "https://emeraldbook.org/news/dec-2526-2/",
-          "time": "3h ago",
+          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "Gratitude in the Time of Private Equity",
-          "summary": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 44 # Comments: 7",
+          "title": "Building language models from scratch [video]",
+          "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 129 # Comments: 13",
           "source": "Hacker News Front",
-          "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
-          "time": "4h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
-          "summary": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/120982",
-          "time": "5h ago",
-          "tags": [],
-          "market": "中国"
-        },
-        {
-          "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-          "summary": "Article URL: https://facebookresearch.github.io/DeFormer/ Comments URL: https://news.ycombinator.com/item?id=51098063 Points: 34 # Comments: 8",
-          "source": "Hacker News Front",
-          "url": "https://facebookresearch.github.io/DeFormer/",
-          "time": "5h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "OpenRouter for Uncensored Models",
-          "summary": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 155 # Comments: 73",
-          "source": "Hacker News Front",
-          "url": "https://openuncensored.com",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Removing a fraud prevention test from Claude",
-          "summary": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 424 # Comments: 294",
-          "source": "Hacker News Front",
-          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Humane",
-          "summary": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 173 # Comments: 71",
-          "source": "Hacker News Front",
-          "url": "https://www.yanirnulman.com/humane",
-          "time": "6h ago",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "time": "2h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "src": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-        },
-        {
-          "idx": 2,
           "title": "Animating worlds",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/animating-worlds"
         },
         {
-          "idx": 3,
+          "idx": 2,
           "title": "A Sonnet for Another Machine",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         },
         {
-          "idx": 4,
+          "idx": 3,
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates"
         },
         {
+          "idx": 4,
+          "title": "An update on OpenAI’s approach to safety cases",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/openai-safety-cases-update"
+        },
+        {
           "idx": 5,
-          "title": "Bringing real-time security oversight to AI agents",
-          "src": "Google DeepMind",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          "title": "Opening an OpenAI Office in Canada",
+          "src": "OpenAI Blog",
+          "url": "https://openai.com/index/opening-an-openai-office-in-canada"
         }
       ],
       "aiBrief": {
@@ -274,15 +274,6 @@
       },
       "news": [
         {
-          "title": "Dedicated cryptanalysis safeguards for Gemini",
-          "summary": "",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-          "time": "1d ago",
-          "tags": [],
-          "market": null
-        },
-        {
           "title": "Animating worlds",
           "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
           "source": "OpenAI Blog",
@@ -305,16 +296,7 @@
           "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "time": "6d ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Bringing real-time security oversight to AI agents",
-          "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-          "source": "Google DeepMind",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-          "time": "6d ago",
+          "time": "2026-12-22",
           "tags": [],
           "market": null
         },
@@ -323,7 +305,7 @@
           "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
           "source": "OpenAI Blog",
           "url": "https://openai.com/index/openai-safety-cases-update",
-          "time": "6d ago",
+          "time": "2026-12-22",
           "tags": [],
           "market": null
         },
@@ -362,6 +344,24 @@
           "time": "2026-12-21",
           "tags": [],
           "market": null
+        },
+        {
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "time": "2026-12-21",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "The next generation of game development",
+          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+          "source": "OpenAI Blog",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "time": "2026-12-21",
+          "tags": [],
+          "market": null
         }
       ]
     },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+          "title": "US expands Tesla door handle probe to almost all vehicles in the country",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss"
+          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+          "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
         },
         {
           "idx": 5,
-          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss"
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "src": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-          "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
+          "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+          "summary": "US envoy Mike Waltz defended President Donald Trump’s order for strikes on Cuba at the UN Security Council.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-          "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
+          "title": "India says Bangladesh’s ousted PM Hasina wants to return voluntarily",
+          "summary": "Protests erupt across Bangladesh as Sheikh Hasina pledges another attempt to return despite facing a death sentence.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+          "url": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-          "summary": "Nakilat reports no crew injuries after the Bu Samra gas carrier is hit in the Strait of Hormuz.",
+          "title": "US expands Tesla door handle probe to almost all vehicles in the country",
+          "summary": "US agency investigates Tesla models with electronic door handles, affecting nearly 3.7 million Teslas.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-          "time": "1h ago",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
-          "summary": "Foreign minister's yearend speech on US-China relations includes criticism of 'arbitrary' US attack on Cuba.",
+          "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+          "summary": "Sudan Doctors Network warns of further deaths as disease spreads at an overcrowded jail in Sudan’s Darfur region.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
-          "time": "1h ago",
+          "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
-          "summary": "Heatwaves, fires and floods hit six continents, with El Nino only part of the story, according to a new climate report.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-          "summary": "Iran's Foreign Minister Abbas Araghchi calls the US a 'significant and urgent threat' to global peace.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
-          "summary": "Also in today’s newsletter: European IPOs and Shell’s court cases",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
-          "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
-          "source": "FT World",
-          "url": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Thousands march in Havana to condemn US military strikes",
-          "summary": "Thousands of Cubans have marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/thousands-march-in-havana-to-condemn-us-military-strikes?traffic_source=rss",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-          "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-          "time": "2h ago",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "US attack prompts Cuban clampdown on dissidents",
+          "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Russia and China condemn US strikes on Cuba",
+          "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+          "summary": "The statement, signed by each country's top diplomat, signals deepening ties amid growing global uncertainty.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+          "summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+          "time": "1h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Trump’s Cuba Strikes Test US Primacy",
+          "title": "Court Halts Kalshi, Coinbase Single-Stock Perp Trading",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase"
         },
         {
           "idx": 2,
-          "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+          "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january"
         },
         {
           "idx": 3,
-          "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
+          "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge"
         },
         {
           "idx": 4,
-          "title": "European IPOs buck global trend to shrink in 2026",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1"
+          "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027"
         },
         {
           "idx": 5,
-          "title": "10 ‘grey swans’ for markets in 2027",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1"
+          "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike"
         }
       ],
       "aiBrief": {
@@ -806,29 +806,83 @@
       },
       "news": [
         {
-          "title": "Trump’s Cuba Strikes Test US Primacy",
-          "summary": "President Donald Trump launched predawn airstrikes against a Cuban naval shipyard on Monday and threatened further attacks if talks with Havana stall, even as defense experts questioned his claim that the island’s fledgl",
+          "title": "Court Halts Kalshi, Coinbase Single-Stock Perp Trading",
+          "summary": "A New York federal judge temporarily blocked trading of single-stock “perpetual” futures on Kalshi Inc., Coinbase Global Inc. and Kraken-owned Bitnomial.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-29/trump-s-cuba-strikes-test-us-primacy-video",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
-          "summary": "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from th",
+          "title": "Treasury Options See Heavy Buying of Bullish Wagers for January",
+          "summary": "The Treasury market this week has seen strong demand for bets on a rally in 10-year note futures using options that expire next month, including one on Tuesday for about $9.4 million.",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasury-options-see-heavy-buying-of-bullish-wagers-for-january",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Saudi Prince Alwaleed’s Firm Sells $2 Billion of Global Stocks",
-          "summary": "Saudi Prince Alwaleed bin Talal’s Kingdom Holding Co. sold part of its stakes in more than ten of its international investments for about $2 billion as it continues to reshape its portfolio.",
+          "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+          "summary": "Soybeans edged higher with top importer China reportedly snatching up US cargoes in the wake of an easing in prices Monday, bringing the Asia nation closer to meeting a commitment to buy 25 million tons of American suppl",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Options Traders Position for Rally in Tech Stocks in Early 2027",
+          "summary": "Traders are loading up on call options on technology stocks, expecting a rally in early 2027 following a bleak end to the year.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/options-traders-position-for-rally-in-tech-stocks-in-early-2027",
           "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Cuba-Linked Penny Stocks of Commodity Firms Soar After US Strike",
+          "summary": "Shares of several small commodities companies with ventures or potential business in Cuba surged on Tuesday as US strikes on the island nation boosted investor hopes for a revival of the firms’ fortunes there.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/cuba-linked-penny-stocks-of-commodity-firms-soar-after-us-strike",
+          "time": "2h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+          "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+          "time": "5h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+          "summary": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+          "time": "5h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "US takes record share of private capital fundraising despite Trump turbulence",
+          "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+          "source": "FT Markets",
+          "url": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+          "time": "8h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Tech Rally Lifts Emerging-Market Stocks as Chip Concerns Ease",
+          "summary": "Emerging-market stocks bounced back from Monday’s losses, led by technology shares, as concerns over the US strike on Cuba and chip-export controls eased.",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/tech-lifts-emerging-market-stocks-as-dollar-haven-bid-fades",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
@@ -837,61 +891,7 @@
           "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
           "source": "FT Markets",
           "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "10 ‘grey swans’ for markets in 2027",
-          "summary": "Some scenarios that might be underpriced by investors in the year ahead",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
-          "summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Shell targeted in series of climate legal test cases",
-          "summary": "Oil and gas group has become ‘central character’ in litigation, say experts",
-          "source": "FT Markets",
-          "url": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "China Property Tycoon’s Tax Bill Is Worth More Than Her Company",
-          "summary": "Zhang Xin rose to prominence as the co-founder of Soho China Ltd. before setting her sights on Manhattan real estate. Now she’s confronting a tax bill that eclipses what she still owns in the Chinese developer.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "China States Opposition to US Strikes on Cuba",
-          "summary": "Global leaders have condemned US airstrikes on Cuba with governments from China to Brazil calling for an immediate end to military action. China called the US move a violation of international law. (Source: Bloomberg)",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-29/china-states-opposition-to-us-strikes-on-cuba-video",
-          "time": "3h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-          "summary": "Treasuries declined across the curve as the US attack on Cuba added to concerns over America’s fiscal health and inflation.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-          "time": "3h ago",
+          "time": "14h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 07:49 UTC",
+      "updated": "Updated 19:24 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
+          "title": "Ask HN: Anti-copyright people, would you commit to changing the law?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51108152"
         },
         {
           "idx": 2,
-          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor"
+          "title": "It will be hard to own local models",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51108107"
         },
         {
           "idx": 3,
-          "title": "Top 10 UX Videos of 2026",
-          "src": "Nielsen Norman",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+          "title": "Hacker News needs to urgently implement multifactor authentication",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107971"
         },
         {
           "idx": 4,
-          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-          "src": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
+          "title": "AI is getting crypto's regulatory straitjacket",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107476"
         },
         {
           "idx": 5,
-          "title": "Winter Break: December 22nd to January 4th",
-          "src": "Stratechery",
-          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
+          "title": "Ask HN: Where do I find good (vibecoded) apps?",
+          "src": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107295"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
-          "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
-          "time": "15h ago",
+          "title": "Ask HN: Anti-copyright people, would you commit to changing the law?",
+          "summary": "Repharsing the title below because on many past forums it was a rule. I know HN does not follow it, but primo - I would feel dirty, and secundo - title limits yield ambiguous statements. Here it is: If you oppose the cur",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51108152",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
-          "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
-          "time": "18h ago",
+          "title": "It will be hard to own local models",
+          "summary": "they know they cant forbid local models. it doesnt need a passing of a new law to forbid ordinary people to own local models. torrenting is a thing, and they know it. so, what would they rather do? easy, control the supp",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51108107",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Top 10 UX Videos of 2026",
-          "summary": "The videos published in 2026 that were most popular at launch",
-          "source": "Nielsen Norman",
-          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
-          "time": "3d ago",
+          "title": "Hacker News needs to urgently implement multifactor authentication",
+          "summary": "Seems very few want any additional fuctionality out of Hacker News. When I made a thread about it, it saw little traction. Yeah. But security is very pressing. In this era of AI-accelerated hacking and instant malware, p",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107971",
+          "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
-          "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
-          "time": "5d ago",
+          "title": "AI is getting crypto's regulatory straitjacket",
+          "summary": "The current regulatory pressure for AI is the exact same playbook they used to regulate crypto. Same \"safety\" claims, and same proposed solution: KYC everyone that wants to use it. And if we let them do what they did wit",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107476",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Winter Break: December 22nd to January 4th",
-          "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. G",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
-          "time": "6d ago",
+          "title": "Ask HN: Where do I find good (vibecoded) apps?",
+          "summary": "It became very easy to create good free alternatives to major paid software with agentic engineering. Where do I find those apps? For example I am searching for a good piano leaning app with simple songs that can listen ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51107295",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
-          "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
-          "time": "6d ago",
+          "title": "Ask HN: Best WiFi Camera for Outside?",
+          "summary": "I was looking for a wifi camera that could work outside in hot humid weather. I would like to have something I could hack on and maybe setup an mcp with it. What camera do you use for outdoors? Comments URL: https://news",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51106688",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
-          "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
-          "time": "2026-12-21",
+          "title": "Ask HN: Are there efforts to train public, community-oriented AI models?",
+          "summary": "There seems to be a lot of concern and fear around the misuse of open-weight AI models for malicious purposes. But locally-hosted open-weight / open-source models have been very useful to me. I only want a model that is ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51106102",
+          "time": "2h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
-          "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
-          "time": "2026-12-21",
+          "title": "Ask HN: Do you still compact the context early, by the end of 2026?",
+          "summary": "Not so long ago, the common lore was that with the context ~40% full, an LLM model starts to lose track and it should be compacted. I somehow stopped caring about this at some point and realized that the harness (at leas",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51105589",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "The 2026 Stratechery Year in Review",
-          "summary": "The most popular and most important posts on Stratechery in 2026.",
-          "source": "Stratechery",
-          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-          "time": "2026-12-21",
+          "title": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+          "summary": "I know deluges of LLM-authored PRs and bug reports have long been an issue for larger open source projects, but over the past month or so I've seen a sudden influx of PRs across a number of projects I help maintain. Weir",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51105481",
+          "time": "3h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, dr",
-          "summary": "Community Wisdom 310",
-          "source": "Lenny's Newsletter",
-          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
-          "time": "2026-12-19",
+          "title": "Ask HN: Do you feel confident shipping AI coded features without reviewing it?",
+          "summary": "Seems to me the companies are pursuing a way to blindly ship features from software factories without looking at the code. They are arguing we should stop looking at the code the same way we stopped writing it manually? ",
+          "source": "Hacker News Ask",
+          "url": "https://news.ycombinator.com/item?id=51105312",
+          "time": "3h ago",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-29T07:49:20.754Z"
+  "generatedAt": "2026-12-29T19:24:44.557Z"
 }
