@@ -15,38 +15,38 @@
       "code": "01 / TECHNOLOGY",
       "slot": "slot-tech",
       "icon": "💻",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:14 UTC",
       "summary": "今日主线：AI 硬件价格下探 — 苹果 Vision Pro 2 定价腰斩、小米 SU7 Ultra 升级款发布、英伟达 Rubin 压低推理成本。中美市场同步加速消费级 AI 布局。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Request Your Claude Data",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
           "src": "Hacker News Front",
-          "url": "https://declauding.org/"
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic"
         },
         {
           "idx": 2,
-          "title": "We live in a poorly written sci-fi movie",
-          "src": "Hacker News Front",
-          "url": "https://galshaya.com/sci-fi"
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
         },
         {
           "idx": 3,
-          "title": "城市漫游指南：在神户、在山与海之间散步",
-          "src": "少数派",
-          "url": "https://sspai.com/post/121822"
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "src": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/"
         },
         {
           "idx": 4,
-          "title": "Computer, Please",
+          "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
           "src": "Hacker News Front",
-          "url": "https://computerplease.dev/"
+          "url": "https://packages.ubuntu.com/"
         },
         {
           "idx": 5,
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "title": "Most frontier labs are tracking you, and you cannot stop them",
           "src": "Hacker News Front",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+          "url": "https://awfulaitools.com/blog"
         }
       ],
       "aiBrief": {
@@ -96,92 +96,92 @@
       },
       "news": [
         {
-          "title": "Request Your Claude Data",
-          "summary": "Article URL: https://declauding.org/ Comments URL: https://news.ycombinator.com/item?id=51128612 Points: 232 # Comments: 34",
+          "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+          "summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 25 # Comments:",
           "source": "Hacker News Front",
-          "url": "https://declauding.org/",
+          "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+          "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+          "time": "just now",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+          "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+          "summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 50 # Comments: 17",
+          "source": "Hacker News Front",
+          "url": "https://packages.ubuntu.com/",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Most frontier labs are tracking you, and you cannot stop them",
+          "summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 292 # Comments: 125",
+          "source": "Hacker News Front",
+          "url": "https://awfulaitools.com/blog",
+          "time": "1h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Nimony 6.0.0 – The final evolution of Nim",
+          "summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 83 # Comments: 18",
+          "source": "Hacker News Front",
+          "url": "https://nimony.org/version_6_0_0.html",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+          "summary": "Article URL: https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-",
+          "source": "Hacker News Front",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+          "time": "2h ago",
+          "tags": [],
+          "market": "欧美"
+        },
+        {
+          "title": "The next wave of fusion power startups promise to do it cheaper and faster",
+          "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "We live in a poorly written sci-fi movie",
-          "summary": "Article URL: https://galshaya.com/sci-fi Comments URL: https://news.ycombinator.com/item?id=51128534 Points: 110 # Comments: 50",
-          "source": "Hacker News Front",
-          "url": "https://galshaya.com/sci-fi",
+          "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+          "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
           "time": "3h ago",
           "tags": [],
           "market": "欧美"
         },
         {
-          "title": "城市漫游指南：在神户、在山与海之间散步",
-          "summary": "从大阪到神户离开海游馆，我们折回大阪市区。原本的打算很简单，先把路上缺的东西买齐，再动身去神户。大阪站和梅田连成一片，地上地下层层相接，像一副咬合得很好的齿轮，置办些日用品并不费什么力气。东西拎在手里 ...查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/121822",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "summary": "Article URL: https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/ Comments URL: https://news.ycombinator.com/item?id=5113",
+          "source": "Hacker News Front",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
           "time": "4h ago",
-          "tags": [],
-          "market": "中国"
-        },
-        {
-          "title": "Computer, Please",
-          "summary": "Article URL: https://computerplease.dev/ Comments URL: https://news.ycombinator.com/item?id=51127216 Points: 157 # Comments: 46",
-          "source": "Hacker News Front",
-          "url": "https://computerplease.dev/",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-          "summary": "Article URL: https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://news.ycombinator.com/item?id=51127182 Points: 448 # Comments: 111",
-          "source": "Hacker News Front",
-          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
-          "time": "6h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "派早报：阿里巴巴推出 Qwen 系列新款模型等",
-          "summary": "deepin 27 正式版发布、Pixel 系列将移除 AI 拍摄指导功能等。查看全文",
-          "source": "少数派",
-          "url": "https://sspai.com/post/121983",
-          "time": "6h ago",
-          "tags": [],
-          "market": "中国"
-        },
-        {
-          "title": "The EPA won’t pull the plug on its online archive just yet",
-          "summary": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images After initially setting a December 31st deadline to shutter i",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-          "time": "8h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Cryptographic Algorithm Transitions",
-          "summary": "https://www.reuters.com/business/finance/after-weeks-specula... Comments URL: https://news.ycombinator.com/item?id=51125724 Points: 514 # Comments: 326",
-          "source": "Hacker News Front",
-          "url": "https://csrc.nist.gov/projects/crypto-transitions",
-          "time": "8h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "Running Windows NT on a PlayStation 2",
-          "summary": "Article URL: https://rgsilva.com/blog/ps2-nt/ Comments URL: https://news.ycombinator.com/item?id=51125610 Points: 80 # Comments: 58",
-          "source": "Hacker News Front",
-          "url": "https://rgsilva.com/blog/ps2-nt/",
-          "time": "8h ago",
-          "tags": [],
-          "market": "欧美"
-        },
-        {
-          "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-          "summary": "Article URL: https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/ Comments URL: https://news.ycombinator.com/item?id=5112",
-          "source": "Hacker News Front",
-          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-          "time": "9h ago",
           "tags": [],
           "market": "欧美"
         }
@@ -194,38 +194,38 @@
       "code": "02 / ARTIFICIAL INTELLIGENCE",
       "slot": "slot-ai",
       "icon": "🤖",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:14 UTC",
       "summary": "今日聚焦：Agent 应用爆发 — Anthropic 发 Claude Opus 4.7 刷新编码 SOTA，DeepSeek R2 开源比肩 o3，Cursor 估值 120 亿。技术层和应用层同步推进。",
       "coreArticles": [
         {
           "idx": 1,
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "src": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery"
+        },
+        {
+          "idx": 2,
           "title": "Animating worlds",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/animating-worlds"
         },
         {
-          "idx": 2,
+          "idx": 3,
           "title": "A Sonnet for Another Machine",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
         },
         {
-          "idx": 3,
+          "idx": 4,
           "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/chatgpt-financial-services-updates"
         },
         {
-          "idx": 4,
+          "idx": 5,
           "title": "An update on OpenAI’s approach to safety cases",
           "src": "OpenAI Blog",
           "url": "https://openai.com/index/openai-safety-cases-update"
-        },
-        {
-          "idx": 5,
-          "title": "Opening an OpenAI Office in Canada",
-          "src": "OpenAI Blog",
-          "url": "https://openai.com/index/opening-an-openai-office-in-canada"
         }
       ],
       "aiBrief": {
@@ -273,6 +273,15 @@
         ]
       },
       "news": [
+        {
+          "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "summary": "",
+          "source": "HuggingFace Daily",
+          "url": "https://huggingface.co/blog/agentic-resource-discovery",
+          "time": "1d ago",
+          "tags": [],
+          "market": null
+        },
         {
           "title": "Animating worlds",
           "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
@@ -353,15 +362,6 @@
           "time": "2026-12-21",
           "tags": [],
           "market": null
-        },
-        {
-          "title": "The next generation of game development",
-          "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-          "source": "OpenAI Blog",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "time": "2026-12-21",
-          "tags": [],
-          "market": null
         }
       ]
     },
@@ -372,38 +372,38 @@
       "code": "03 / GLOBAL AFFAIRS",
       "slot": "slot-intl",
       "icon": "🌍",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:14 UTC",
       "summary": "今日主线：阵营化供应链正在成形 — G7 关键矿产框架、美欧数字税妥协、中东边境缓和，背后是地缘竞争的资源重组。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Who can hold the US accountable for the Havana strike?",
+          "title": "FCC approves second US data centre project in space",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss"
         },
         {
           "idx": 2,
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "src": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+          "src": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
         },
         {
           "idx": 3,
-          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
+          "title": "Cuba deploys military vehicle in Havana after US strike",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
         },
         {
           "idx": 4,
-          "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
+          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
           "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss"
+          "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss"
         },
         {
           "idx": 5,
-          "title": "Man United end year on a high as confidence returns with back-to-back wins",
-          "src": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss"
+          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+          "src": "FT World",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
         }
       ],
       "aiBrief": {
@@ -451,92 +451,92 @@
       },
       "news": [
         {
-          "title": "Who can hold the US accountable for the Havana strike?",
-          "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
+          "title": "FCC approves second US data centre project in space",
+          "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
           "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Trump signs legislation to ban Chinese cars from US market",
-          "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+          "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
+          "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Cuba deploys military vehicle in Havana after US strike",
+          "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+          "summary": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+          "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Canada faces looming Trump tariff deadline",
+          "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
+          "summary": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+          "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-          "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-          "time": "just now",
+          "title": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+          "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+          "source": "FT World",
+          "url": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+          "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-          "summary": "Sudanese families want to return home, reopen businesses, and get their children back to school.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Man United end year on a high as confidence returns with back-to-back wins",
-          "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Shamans in Peru urge peace, warn of natural disasters in 2027",
-          "summary": "A group of Shamans in Peru called for peace particularly between the United States and Cuba.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/shamans-in-peru-urge-peace-warn-of-natural-disasters-in-2027?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Cape Verde, Antonelli, Valkyries and more: Top six sports moments of 2026",
-          "summary": "From football and basketball to athletics and Formula 1, Al Jazeera selects its highlights from the last 12 months.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/31/antonelli-cape-verde-valkyries-sawe-olympics-top-moments-2026?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Trump signs order banning money transfers to Somalia from or through US",
-          "summary": "Trump bans money transfers to Somalia, where remittances account for nearly a quarter of the country’s GDP.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/trump-signs-order-banning-money-transfers-to-somalia-from-or-through-us?traffic_source=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-          "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-          "time": "just now",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-          "summary": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss",
-          "time": "just now",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
+          "time": "2h ago",
           "tags": [],
           "market": null
         }
@@ -549,7 +549,7 @@
       "code": "04 / CHINA POLICY",
       "slot": "slot-cn",
       "icon": "🇨🇳",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:14 UTC",
       "summary": "今日重点：稳增长 + 促消费双轮驱动 — 中央经济工作会议定调、国企改革三年方案、京沪穗同步启动消费季。",
       "coreArticles": [
         {
@@ -726,38 +726,38 @@
       "code": "05 / MARKETS",
       "slot": "slot-stock",
       "icon": "📈",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:15 UTC",
       "summary": "今日市场：A 股 AI 算力领涨（+1.24%）；美股英伟达冲高回落；南向资金净流入港股 63 亿，腾讯、美团获加仓。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
+          "title": "Are Hedge Funds a Growing Risk to the Financial System?",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video"
         },
         {
           "idx": 2,
-          "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
+          "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record"
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025"
         },
         {
           "idx": 3,
-          "title": "Copper jumps after Trump imposes new tariff",
-          "src": "FT Markets",
-          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+          "title": "The CEO Job Is Being Rewritten",
+          "src": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video"
         },
         {
           "idx": 4,
-          "title": "Oil rises on fears of fresh Iran attack",
+          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
           "src": "FT Markets",
-          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893"
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
         },
         {
           "idx": 5,
-          "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+          "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
           "src": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai"
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video"
         }
       ],
       "aiBrief": {
@@ -806,92 +806,92 @@
       },
       "news": [
         {
-          "title": "Chinese Holdings of Overseas Debt Climb 7% to New All-Time High",
-          "summary": "Chinese holdings of debt securities issued by overseas entities rose to another record high last quarter, signaling increased demand among local investors to diversify their assets.",
+          "title": "Are Hedge Funds a Growing Risk to the Financial System?",
+          "summary": "Hedge funds are playing a bigger role in the US Treasury market, but does better risk management make the financial system safer? Lou Crandall, chief economist at Wrightson ICAP, joins Tracy Alloway and Joe Weisenthal to",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/chinese-holdings-of-overseas-debt-climb-7-to-new-all-time-high",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "West African Stocks Seen Cooling in 2027 After 19-Year Record",
-          "summary": "A rally in West African stocks that delivered the regional market’s best annual performance in almost two decades is set to stall in 2027 as financial conditions tighten, according to analysts.",
+          "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+          "summary": "The dollar extended its rally on the final day of the year to reach its highest level since March 2025, as a jump in oil prices fanned inflation concerns and cemented expectations for further Federal Reserve interest-rat",
           "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/west-african-stocks-seen-cooling-in-2027-after-19-year-record",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
           "time": "just now",
           "tags": [],
           "market": null
         },
         {
-          "title": "Copper jumps after Trump imposes new tariff",
-          "summary": "15% levy on refined metal to take effect in January",
+          "title": "The CEO Job Is Being Rewritten",
+          "summary": "The job of a corporate leader is no longer just about delivering business results. Ivanhoe Electric Executive Chairman Robert Friedland, HealthEquity CEO Scott Cutler and BHS CEO Bess Freedman discuss the rising demands ",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
+          "time": "just now",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+          "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
           "time": "1h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Oil rises on fears of fresh Iran attack",
-          "summary": "Trump reported to be seriously weighing return to major military strikes",
+          "title": "Mideast War Risk Spikes on Speculation Over New Iran Strikes",
+          "summary": "The Middle East is facing the risk of renewed war, with the US reported to be weighing fresh strikes on Iran, Israel convening its top security officials and Tehran vowing to retaliate against any new attack. Israeli Pri",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/mideast-war-risk-spikes-video",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Exxon Said to Pick Oil Veteran Tucker to Lead Gas, Power Trading",
+          "summary": "ExxonMobil Holdings Corp. is set to name seasoned oil trader Matt Tucker as global head of natural gas and power trading, according to people with direct knowledge of the moves, an area where the company is seeking to bo",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/exxon-said-to-pick-oil-veteran-tucker-to-lead-gas-power-trading",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+          "summary": "President Donald Trump is imposing a 15% tariff on refined copper imports starting Jan. 1. Ivanhoe Electric Executive Chairman Robert Friedland discusses what the tariffs mean for the mining industry. (Source: Bloomberg)",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video",
+          "time": "1h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Stocks See Worst Final Trading Day Since 1996 on Inflation Fears",
+          "summary": "US stocks were on track for their worst closing day of the year in three decades as investors assessed a fresh spate of inflation triggers, with copper prices soaring on new US tariffs and oil jumping on a report that Pr",
+          "source": "Bloomberg Markets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+          "time": "6h ago",
+          "tags": [],
+          "market": null
+        },
+        {
+          "title": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+          "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-          "time": "1h ago",
+          "url": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+          "time": "8h ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
-          "summary": "War in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "US to Impose 15% Tariff on Refined Copper Imports",
-          "summary": "The Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1. The tariff, which includes copper alloys, is set to rise to 30% a year later on Jan. 1, 2028, the White House said in a fact she",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
-          "time": "1h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
-          "summary": "Indian stocks are set to end a decade-long streak of annual gains, as a late-year recovery proves insufficient to negate the fallout from foreign capital flight, trade tensions and elevated oil prices.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
-          "summary": "Wheat prices were on track for the first annual rise since 2022, as conflicts in Europe and the Middle East disrupted supplies of the staple grain to buyers worldwide.",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
-          "summary": "Shares of Yes Bank Ltd. declined after Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in a $5.7 billion deal, which marks a major expansion of the Japanese lender’s presence in India and the b",
-          "source": "Bloomberg Markets",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
-          "time": "2h ago",
-          "tags": [],
-          "market": null
-        },
-        {
-          "title": "UK stocks’ biggest winners and losers of 2026",
-          "summary": "‘Picks and shovels’ suppliers to AI companies shone, along with the FTSE’s champions in oil and gas",
+          "title": "Q&A: What happens next if you’re in line for car finance compensation?",
+          "summary": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
           "source": "FT Markets",
-          "url": "https://www.ft.com/content/cdfd67d5-3ecd-47f8-9827-5bf367d0e473?syn-25a6b1a6=1",
-          "time": "2h ago",
+          "url": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
+          "time": "8h ago",
           "tags": [],
           "market": null
         }
@@ -904,38 +904,38 @@
       "code": "06 / LEARNING",
       "slot": "slot-study",
       "icon": "📚",
-      "updated": "Updated 07:33 UTC",
+      "updated": "Updated 19:15 UTC",
       "summary": "今日学习主题收敛到「AI 时代的 PM 能力重塑」：产品判断力、UX 新范式、用户调研 AI 工具化、硬件软件结合 — 三篇长文值得精读。",
       "coreArticles": [
         {
           "idx": 1,
-          "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51129320"
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "src": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on"
         },
         {
           "idx": 2,
-          "title": "Is learning with a code project obsolete?",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51129131"
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "src": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor"
         },
         {
           "idx": 3,
-          "title": "The Depressing Loss of Feats",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128631"
+          "title": "Top 10 UX Videos of 2026",
+          "src": "Nielsen Norman",
+          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
         },
         {
           "idx": 4,
-          "title": "Ask HN: What personal tool did you build with coding agents in 2026?",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128503"
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "src": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why"
         },
         {
           "idx": 5,
-          "title": "The state of Rust LLM inference",
-          "src": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128386"
+          "title": "Winter Break: December 22nd to January 4th",
+          "src": "Stratechery",
+          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/"
         }
       ],
       "aiBrief": {
@@ -983,92 +983,92 @@
       },
       "news": [
         {
-          "title": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-          "summary": "I was quite enjoying my AI Ultra plan for all the various perks it came with, felt like a goodie bag (even though Antigravity usage limits still don't compare to say, what I would get out of a Codex or Claude plan.) I ha",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51129320",
-          "time": "1h ago",
+          "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+          "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Is learning with a code project obsolete?",
-          "summary": "I am writing a game. It requires all the design skills. Is the approach obsolete? https://github.com/pcblues/beyondthehit Comments URL: https://news.ycombinator.com/item?id=51129131 Points: 1 # Comments: 0",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51129131",
-          "time": "1h ago",
+          "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "time": "3d ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "The Depressing Loss of Feats",
-          "summary": "This has to be the least interesting example of what would once have been a most interesting feat. https://www.youtube.com/watch?v=UG3BvGyPEW4 It's so depressing. Up until a couple years ago this would have been stunning",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128631",
-          "time": "3h ago",
+          "title": "Top 10 UX Videos of 2026",
+          "summary": "The videos published in 2026 that were most popular at launch",
+          "source": "Nielsen Norman",
+          "url": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication",
+          "time": "6d ago",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: What personal tool did you build with coding agents in 2026?",
-          "summary": "Most of the coding agent discussion this year focused on big production rewrites and frontier math, so I'm more curious about the smaller, personal tools people built for themselves. A few that stuck with me: Blake Watso",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128503",
-          "time": "3h ago",
+          "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+          "summary": "Watch now (20 mins) | 🎙️ Jacob Andreou (Microsoft) shows how his team turned Copilot around and why context, not smarter models, makes AI useful at work",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+          "time": "2026-12-23",
           "tags": [],
           "market": null
         },
         {
-          "title": "The state of Rust LLM inference",
-          "summary": "A long time ago I wanted to use my two 3090's to run LLMs locally for coding projects, and couldn't get speed parity with https://github.com/EricLBuehler/mistral.rs. Opened an issue about it but they couldn't reproduce, ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128386",
-          "time": "3h ago",
+          "title": "Winter Break: December 22nd to January 4th",
+          "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the week of January 4. G",
+          "source": "Stratechery",
+          "url": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+          "time": "2026-12-22",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: What videos have had a big impact on your life?",
-          "summary": "I'll start. Creative Writing Lectures at BYU by Brandon Sanderson: https://www.youtube.com/playlist?list=PLSH_xM-KC3Zv-79sVZTTj-YA6IAqh8qeQ. I noticed that there is a 2025 version of it available as well now - https://ww",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128079",
-          "time": "4h ago",
+          "title": "Why AI is creating a boom of new artists | Inside the next creator economy",
+          "summary": "Listen now (73 mins) | Jack Brody, CPO of Suno, on AI and music rights, why PM demand is rising, and how to build a retention flywheel that actually compounds",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new",
+          "time": "2026-12-22",
           "tags": [],
           "market": null
         },
         {
-          "title": "Tell HN: I'm sick of the AI witch hunters",
-          "summary": "The people who turn up in the comments and say any use of AI makes your work slop. The people who accuse you of using AI like it’s a bad thing. The people who don’t actually know what AI can do and not do, they think tha",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128066",
-          "time": "4h ago",
+          "title": "🎙️ How I AI: Opus 5.6 & Sonnet 5.6 review: Great code, terrible taste",
+          "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review",
+          "time": "2026-12-21",
           "tags": [],
           "market": null
         },
         {
-          "title": "CS Junior Here",
-          "summary": "Hi, I'm a CS junior from India, and I have some doubts. I've explored domains like robotics and ML. Which skills should I learn to get a job that pays well and is AI-proof? Also, is LeetCode a must even in this AI era? I",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51128050",
-          "time": "4h ago",
+          "title": "My honest Opus 5.6 and Sonnet 5.6 review",
+          "summary": "Listen now | 🎙️ My honest Opus 5.6 and Sonnet 5.6 review: what each model is great at, where both have bad taste, and the prompts that kept Opus working all night",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas",
+          "time": "2026-12-21",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Has your AI missed things People spotted easily?",
-          "summary": "Has it ever happened to you that you published or created something using AI and it completely overlooked simple things that normal people spotted in seconds? I had just posted my Paper on HN but something very unexpecte",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51127682",
-          "time": "5h ago",
+          "title": "The 2026 Stratechery Year in Review",
+          "summary": "The most popular and most important posts on Stratechery in 2026.",
+          "source": "Stratechery",
+          "url": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+          "time": "2026-12-21",
           "tags": [],
           "market": null
         },
         {
-          "title": "Ask HN: Best Implementation of the Fourier Transform?",
-          "summary": "I feel like the conventional wisdom is that FFTW is the gold-standard for numerically computing the FFT: it's fast, flexible, and accurate enough for serious scientific computing. Recently, some competitors have come on ",
-          "source": "Hacker News Ask",
-          "url": "https://news.ycombinator.com/item?id=51127016",
-          "time": "6h ago",
+          "title": "🧠 Community Wisdom: Taming AI-generated sprawl, dealing with AI career anxiety, breaking into PM from a non-PM role, dr",
+          "summary": "Community Wisdom 310",
+          "source": "Lenny's Newsletter",
+          "url": "https://www.lennysnewsletter.com/p/community-wisdom-taming-ai-generated",
+          "time": "2026-12-19",
           "tags": [],
           "market": null
         }
@@ -2816,5 +2816,5 @@
     "stock",
     "study"
   ],
-  "generatedAt": "2026-12-31T07:33:42.060Z"
+  "generatedAt": "2026-12-31T19:15:09.193Z"
 }
